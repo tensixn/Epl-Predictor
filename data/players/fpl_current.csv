@@ -1,680 +1,680 @@
 fpl_id,first_name,second_name,web_name,club,position,minutes,starts,goals_scored,assists,clean_sheets,goals_conceded,yellow_cards,expected_goals,expected_assists,status,news,gameweeks,as_of
-2,Kepa,Arrizabalaga Revuelta,Arrizabalaga,Arsenal,Goalkeeper,20,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-8,Riccardo,Calafiori,Calafiori,Arsenal,Defender,962,12,1,2,6,9,1,1.26,1.08,a,,14,2026-12-07
-20,Max,Dowman,Dowman,Arsenal,Midfield,49,0,0,0,0,0,0,0.0,0.11,a,,14,2026-12-07
-14,Eberechi,Eze,Eze,Arsenal,Midfield,511,5,2,1,1,4,0,1.64,0.61,a,,14,2026-12-07
-27,Gabriel,Fernando de Jesus,G.Jesus,Arsenal,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Barcelona permanently,14,2026-12-07
-23,Fábio,Ferreira Vieira,Fábio Vieira,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Hamburger SV permanently,14,2026-12-07
-452,Bruno,Guimarães Rodriguez Moura,Bruno G.,Arsenal,Midfield,685,8,2,0,4,8,2,1.15,0.67,a,,14,2026-12-07
-25,Viktor,Gyökeres,Gyökeres,Arsenal,Attack,326,2,0,1,2,0,1,1.39,1.14,a,,14,2026-12-07
-26,Kai,Havertz,Havertz,Arsenal,Attack,976,12,4,1,6,11,1,3.45,0.8,a,,14,2026-12-07
-9,Piero,Hincapié,Hincapie,Arsenal,Defender,231,1,0,0,0,2,0,0.02,0.11,a,,14,2026-12-07
-31,Ezri,Konsa Ngoyo,Konsa,Arsenal,Defender,1001,11,1,0,5,10,1,0.64,0.07,a,,14,2026-12-07
-7,Myles,Lewis-Skelly,Lewis-Skelly,Arsenal,Midfield,500,6,0,0,3,3,2,0.22,0.68,a,,14,2026-12-07
-16,Noni,Madueke,Madueke,Arsenal,Midfield,744,8,2,1,4,6,3,1.52,2.05,a,,14,2026-12-07
-18,Gabriel,Martinelli Silva,Martinelli,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Hilal permanently,14,2026-12-07
-17,Mikel,Merino Zazón,Merino,Arsenal,Midfield,366,3,0,1,2,2,2,1.5,0.68,a,,14,2026-12-07
-3,Illan,Meslier,Meslier,Arsenal,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-11,Cristhian,Mosquera,Mosquera,Arsenal,Defender,168,2,0,0,2,0,0,0.0,0.01,a,,14,2026-12-07
-24,Reiss,Nelson,Nelson,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has departed the club as a free agent.,14,2026-12-07
-22,Ethan,Nwaneri,Nwaneri,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Borussia Dortmund on loan for the rest of the season,14,2026-12-07
-1,David,Raya Martín,Raya,Arsenal,Goalkeeper,1239,14,0,0,7,11,1,0.0,0.01,a,,14,2026-12-07
-13,Declan,Rice,Rice,Arsenal,Midfield,1031,12,0,6,7,9,2,0.61,2.71,a,,14,2026-12-07
-12,Bukayo,Saka,Saka,Arsenal,Midfield,596,7,3,0,4,5,0,3.63,1.2,i,Thigh injury - Expected back 20 Dec,14,2026-12-07
-6,William,Saliba,Saliba,Arsenal,Defender,90,1,0,0,0,1,1,0.26,0.0,a,,14,2026-12-07
-5,Jurriën,Timber,J.Timber,Arsenal,Defender,634,6,1,0,2,9,2,0.67,0.73,a,,14,2026-12-07
-557,Christos,Tzolis,Tzolis,Arsenal,Midfield,601,8,0,2,4,7,2,0.44,1.1,a,,14,2026-12-07
-10,Benjamin,White,White,Arsenal,Defender,592,8,0,3,5,2,0,0.18,1.27,a,,14,2026-12-07
-19,Martín,Zubimendi Ibáñez,Zubimendi,Arsenal,Midfield,100,0,0,0,0,0,0,0.21,0.05,i,Hamstring injury - Expected back 13 Dec,14,2026-12-07
-4,Gabriel,dos Santos Magalhães,Gabriel,Arsenal,Defender,1260,14,2,0,7,11,2,2.07,0.36,a,,14,2026-12-07
-15,Martin,Ødegaard,Ødegaard,Arsenal,Midfield,1121,14,3,1,7,11,1,2.65,3.37,a,,14,2026-12-07
-56,Tammy,Abraham,Abraham,Aston Villa,Attack,71,0,0,0,0,3,0,0.0,0.0,a,,14,2026-12-07
-44,Leon,Bailey,Bailey,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Olympiakos permanently,14,2026-12-07
-46,Ross,Barkley,Barkley,Aston Villa,Midfield,425,4,0,0,1,10,0,0.66,0.23,a,,14,2026-12-07
-29,Marco,Bizot,M.Bizot,Aston Villa,Goalkeeper,90,1,0,0,0,4,0,0.0,0.0,a,,14,2026-12-07
-35,Lamare,Bogarde,Bogarde,Aston Villa,Midfield,16,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-41,Emiliano,Buendía Stati,Buendía,Aston Villa,Midfield,777,9,1,3,2,12,3,2.15,1.17,a,,14,2026-12-07
-50,Bradley,Burrowes,Burrowes,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-32,Matty,Cash,Cash,Aston Villa,Defender,813,9,0,1,2,15,6,0.21,0.74,a,,14,2026-12-07
-672,Modou Kéba,Cissé,Cissé,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-30,Lucas,Digne,Digne,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Paris Saint-Germain permanently,14,2026-12-07
-38,Andrés,García,A.García,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Getafe on loan for the rest of the season,14,2026-12-07
-160,Alejandro,Garnacho Ferreyra,Garnacho,Aston Villa,Midfield,34,0,0,0,0,0,0,0.09,0.05,a,,14,2026-12-07
-54,Joao,Gomes,Gomes,Aston Villa,Midfield,611,8,2,1,1,17,3,0.54,0.4,a,,14,2026-12-07
-618,Leon,Goretzka,Goretzka,Aston Villa,Midfield,298,3,1,0,1,3,1,0.84,0.26,a,,14,2026-12-07
-630,Taylor,Harwood-Bellis,Harwood-Bellis,Aston Villa,Defender,382,4,0,0,1,9,0,0.19,0.21,a,,14,2026-12-07
-51,George,Hemmings,George Hemmings,Aston Villa,Midfield,316,4,0,0,1,9,0,0.07,0.18,a,,14,2026-12-07
-49,Samuel,Iling-Junior,Iling Jr,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Bolton Wanderers on loan for the rest of the season,14,2026-12-07
-166,Nicolas,Jackson,N.Jackson,Aston Villa,Attack,1008,13,6,1,3,14,2,4.22,1.19,a,,14,2026-12-07
-47,Boubacar,Kamara,Kamara,Aston Villa,Midfield,1106,13,0,1,4,18,1,0.45,0.44,a,,14,2026-12-07
-37,Victor,Lindelöf,Lindelöf,Aston Villa,Defender,1170,13,0,0,2,23,0,0.6,0.24,a,,14,2026-12-07
-607,Luka,Lynch,Lynch,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Oxford United on loan until January,14,2026-12-07
-36,Ian,Maatsen,Maatsen,Aston Villa,Defender,965,11,0,0,2,19,3,0.54,0.8,a,,14,2026-12-07
-582,Brian,Madjo,Madjo,Aston Villa,Attack,82,0,2,0,0,2,1,1.16,0.0,a,,14,2026-12-07
-53,Johan,Manzambi,Manzambi,Aston Villa,Midfield,739,10,2,4,2,13,1,2.4,1.34,a,,14,2026-12-07
-631,Ibrahim,Mbaye,Mbaye,Aston Villa,Midfield,246,0,1,2,0,6,0,0.51,0.77,a,,14,2026-12-07
-45,John,McGinn,McGinn,Aston Villa,Midfield,1064,12,2,4,2,19,3,3.46,1.61,a,,14,2026-12-07
-33,Tyrone,Mings,Mings,Aston Villa,Defender,441,4,0,0,2,6,1,0.2,0.03,d,Hamstring injury - 75% chance of playing,14,2026-12-07
-39,Kosta,Nedeljkovic,Nedeljkovic,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Rangers on loan for the rest of the season,14,2026-12-07
-48,Amadou,Onana,Onana,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-606,Triston,Rowe,Rowe,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-596,Matteo,Ruggeri,Ruggeri,Aston Villa,Defender,158,2,0,0,0,3,0,0.03,0.02,i,Hamstring injury - Expected back 13 Dec,14,2026-12-07
-597,Zion,Suzuki,Suzuki,Aston Villa,Goalkeeper,1170,13,0,0,3,19,1,0.0,0.01,a,,14,2026-12-07
-34,Pau,Torres,Pau,Aston Villa,Defender,830,10,0,1,1,17,1,1.21,0.58,a,,14,2026-12-07
-611,Aaron,Wan-Bissaka,Wan-Bissaka,Aston Villa,Defender,363,4,0,0,2,3,0,0.0,0.14,a,,14,2026-12-07
-55,Ollie,Watkins,Watkins,Aston Villa,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Hilal permanently,14,2026-12-07
-667,James,Wright,Wright,Aston Villa,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-52,Alysson Edward Franco,da Rocha dos Santos,Alysson,Aston Villa,Midfield,576,7,4,2,1,9,3,1.2,0.21,a,,14,2026-12-07
-73,Tyler,Adams,Adams,Bournemouth,Midfield,1037,12,0,0,5,15,4,0.18,0.21,a,,14,2026-12-07
-77,Amine,Adli,Adli,Bournemouth,Midfield,102,1,1,0,1,0,0,0.74,0.46,a,,14,2026-12-07
-65,Julián,Araujo Zúñiga,J.Araujo,Bournemouth,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Thigh injury - Unknown return date,14,2026-12-07
-74,David,Brooks,Brooks,Bournemouth,Midfield,144,1,0,0,0,4,1,0.17,0.27,a,,14,2026-12-07
-75,Ryan,Christie,Christie,Bournemouth,Midfield,588,7,0,1,4,9,3,1.07,0.98,a,,14,2026-12-07
-71,Lewis,Cook,Cook,Bournemouth,Midfield,425,4,0,1,4,3,2,0.08,0.38,a,,14,2026-12-07
-59,Will,Dennis,Dennis,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined MK Dons permanently,14,2026-12-07
-615,Michele,Di Gregorio,Di Gregorio,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-62,Bafodé,Diakité,Diakité,Bournemouth,Defender,33,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-58,Fraser,Forster,Forster,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-72,Ben,Gannon-Doak,Gannon-Doak,Bournemouth,Midfield,97,0,0,0,0,4,0,0.12,0.3,a,,14,2026-12-07
-60,James,Hill,Hill,Bournemouth,Defender,1260,14,0,1,5,17,1,0.44,1.07,a,,14,2026-12-07
-608,Daniel,Jebbison,Jebbison,Bournemouth,Attack,31,0,0,0,0,2,0,0.1,0.0,a,,14,2026-12-07
-70,Justin,Kluivert,Kluivert,Bournemouth,Midfield,706,9,3,2,6,5,1,2.85,0.61,a,,14,2026-12-07
-78,Junior,Kroupi,Kroupi.Jr,Bournemouth,Midfield,215,2,0,1,1,3,1,1.53,0.38,a,,14,2026-12-07
-63,Veljko,Milosavljevic,Milosavljević,Bournemouth,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-566,António João,Pereira de Albuquerque Tavares da Silva,Silva,Bournemouth,Defender,1260,14,0,0,5,17,4,1.86,0.69,a,,14,2026-12-07
-57,Đorđe,Petrović,Petrović,Bournemouth,Goalkeeper,1260,14,0,0,5,17,0,0.0,0.0,a,,14,2026-12-07
-81,Álvaro,Rodríguez,Rodríguez,Bournemouth,Attack,74,0,0,0,0,1,0,0.64,0.05,a,,14,2026-12-07
-69,Alex,Scott,Scott,Bournemouth,Midfield,626,7,1,3,2,8,3,0.93,1.38,a,,14,2026-12-07
-67,Rayan Vitor,Simplício Rocha,Rayan,Bournemouth,Midfield,1179,14,1,0,5,15,0,3.44,1.22,a,,14,2026-12-07
-64,Adam,Smith,Smith,Bournemouth,Defender,1169,14,0,0,5,17,4,0.63,0.51,a,,14,2026-12-07
-66,Julio,Soler Barreto,Soler,Bournemouth,Defender,6,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-573,Juanlu,Sánchez,Sanchez,Bournemouth,Defender,18,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-07
-68,Marcus,Tavernier,Tavernier,Bournemouth,Midfield,1123,13,6,1,4,17,4,4.82,2.81,a,,14,2026-12-07
-61,Adrien,Truffert,Truffert,Bournemouth,Defender,1253,14,0,1,5,17,4,0.19,1.29,a,,14,2026-12-07
-76,Alex,Tóth,Tóth.A,Bournemouth,Midfield,17,0,0,0,0,2,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-07
-79,Francisco Evanilson,de Lima Barbosa,Evanilson,Bournemouth,Attack,1179,14,6,5,7,14,1,5.95,1.37,a,,14,2026-12-07
-80,Enes,Ünal,Enes Ünal,Bournemouth,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Getafe permanently,14,2026-12-07
-87,Kristoffer,Ajer,Ajer,Brentford,Defender,1260,14,2,0,5,13,3,1.25,0.4,a,,14,2026-12-07
-105,Jaidon,Anthony,Anthony,Brentford,Midfield,783,9,1,4,4,9,1,2.29,1.22,a,,14,2026-12-07
-661,Ellery,Balcombe,Balcombe,Brentford,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-84,Nathan,Collins,Collins,Brentford,Defender,241,3,0,0,1,1,1,0.51,0.05,i,Knee injury - Expected back 12 Dec,14,2026-12-07
-96,Mikkel,Damsgaard,Damsgaard,Brentford,Midfield,685,7,0,1,4,3,0,0.49,2.07,a,,14,2026-12-07
-103,Josh,Dasilva,Dasilva,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-620,El Hadji Malick,Diouf,Diouf,Brentford,Defender,238,1,0,0,0,2,0,0.11,0.25,a,,14,2026-12-07
-660,Benjamin,Fredrick,Fredrick,Brentford,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-100,Fábio,Freitas Gouveia Carvalho,Carvalho,Brentford,Midfield,22,0,2,1,0,0,2,1.18,0.21,a,,14,2026-12-07
-107,Kaye,Furo,Furo,Brentford,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Unspecified injury - Unknown return date,14,2026-12-07
-89,Rico,Henry,Henry,Brentford,Defender,2,0,0,0,0,0,0,0.0,0.0,i,Hip injury - Unknown return date,14,2026-12-07
-90,Aaron,Hickey,Hickey,Brentford,Defender,350,3,0,0,0,7,1,0.08,0.08,i,Hamstring injury - Expected back 12 Dec,14,2026-12-07
-98,Vitaly,Janelt,Janelt,Brentford,Midfield,1150,13,3,0,5,12,4,0.61,0.9,a,,14,2026-12-07
-97,Mathias,Jensen,Jensen,Brentford,Midfield,373,4,0,2,2,2,0,0.18,0.93,a,,14,2026-12-07
-92,Kim,Ji-soo,Ji-soo,Brentford,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-88,Michael,Kayode,Kayode,Brentford,Defender,1101,13,1,1,5,10,2,1.0,1.28,a,,14,2026-12-07
-82,Caoimhín,Kelleher,Kelleher,Brentford,Goalkeeper,1260,14,0,0,5,13,0,0.0,0.05,a,,14,2026-12-07
-86,Keane,Lewis-Potter,Lewis-Potter,Brentford,Midfield,1080,14,4,1,5,12,0,2.63,1.68,a,,14,2026-12-07
-99,Antoni,Milambo,Milambo,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Lack of match fitness - Expected back 12 Dec,14,2026-12-07
-106,Igor Thiago,Nascimento Rodrigues,Thiago,Brentford,Attack,914,11,3,3,3,12,4,5.39,1.27,a,,14,2026-12-07
-657,Gustavo,Nunes Fernandes Gomes,Nunes,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-95,Dango,Ouattara,O.Dango,Brentford,Midfield,771,10,2,4,4,7,0,2.15,1.35,a,,14,2026-12-07
-565,Mamadou,Sangaré,M.Sangaré,Brentford,Midfield,841,10,0,2,3,11,2,0.63,0.87,a,,14,2026-12-07
-94,Kevin,Schade,Schade,Brentford,Midfield,951,10,4,2,3,11,2,3.72,0.78,a,,14,2026-12-07
-93,Jannik,Schuster,Schuster,Brentford,Defender,298,3,0,1,1,4,0,0.1,0.54,a,,14,2026-12-07
-83,Hákon Rafn,Valdimarsson,Valdimarsson,Brentford,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-108,Callum,Wilson,Wilson,Brentford,Attack,199,2,2,0,1,0,1,0.81,0.29,i,Ankle injury - Expected back 12 Dec,14,2026-12-07
-102,Yehor,Yarmoliuk,Yarmoliuk,Brentford,Midfield,500,5,1,1,2,7,2,0.19,0.87,a,,14,2026-12-07
-85,Sepp,van den Berg,Van den Berg,Brentford,Defender,678,8,0,0,3,7,0,0.22,0.23,a,,14,2026-12-07
-639,José María,Andrés Baixauli,Andrés,Brighton,Midfield,810,10,1,1,6,4,5,0.63,0.49,s,Suspended until 20 Dec,14,2026-12-07
-129,Yasin,Ayari,Ayari,Brighton,Midfield,997,12,3,1,9,4,1,2.87,0.75,a,,14,2026-12-07
-652,Femi,Azeez,Azeez,Brighton,Midfield,11,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-114,Olivier,Boscagli,Boscagli,Brighton,Defender,893,12,0,1,8,8,5,0.14,1.35,a,,14,2026-12-07
-128,Facundo,Buonanotte,Buonanotte,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Elche on loan for the rest of the season,14,2026-12-07
-117,Diego,Coppola,Coppola,Brighton,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-624,Amario,Cozier-Duberry,Cozier-Duberry,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Middlesbrough on loan for the rest of the season,14,2026-12-07
-594,Promise,David,David,Brighton,Attack,23,0,0,0,0,0,1,0.42,0.0,a,,14,2026-12-07
-115,Maxim,De Cuyper,De Cuyper,Brighton,Defender,1138,14,2,4,9,10,4,3.26,2.74,a,,14,2026-12-07
-116,Lewis,Dunk,Dunk,Brighton,Defender,839,9,1,0,5,9,2,0.05,0.21,i,Unspecified injury - Unknown return date,14,2026-12-07
-139,Evan,Ferguson,Ferguson,Brighton,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-07
-124,Pascal,Groß,Groß,Brighton,Midfield,1240,14,4,6,9,10,4,3.7,3.57,a,,14,2026-12-07
-127,Diego,Gómez Amarilla,Gomez,Brighton,Midfield,1175,14,2,3,10,8,0,2.78,1.62,a,,14,2026-12-07
-614,Jaouen,Hadjam,Hadjam,Brighton,Defender,79,0,1,0,0,0,1,0.15,0.05,a,,14,2026-12-07
-123,Jack,Hinshelwood,Hinshelwood,Brighton,Midfield,270,2,3,0,2,2,0,2.65,0.09,a,,14,2026-12-07
-132,Harry,Howell,Howell,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City on loan for the rest of the season,14,2026-12-07
-658,Younes,Ibrahim,Ibrahim,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-113,Ferdi,Kadıoğlu,F.Kadıoğlu,Brighton,Defender,750,10,0,0,6,8,1,0.23,0.37,a,,14,2026-12-07
-121,Mitoma,Kaoru,Mitoma,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-07
-138,Charalampos,Kostoulas,Kostoulas,Brighton,Attack,843,10,3,4,6,9,2,3.34,0.26,a,,14,2026-12-07
-119,João Pedro,Loureiro da Costa,Costinha,Brighton,Defender,622,5,0,0,4,4,2,0.65,0.71,a,,14,2026-12-07
-122,Yankuba,Minteh,Minteh,Brighton,Midfield,76,0,0,0,0,2,0,0.14,0.03,a,,14,2026-12-07
-126,Matt,O'Riley,O'Riley,Brighton,Midfield,10,0,0,0,0,0,0,0.28,0.01,i,Ankle injury - Unknown return date,14,2026-12-07
-134,Nehemiah,Oriola,Oriola,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-600,Ibrahim,Osman,Osman,Brighton,Midfield,53,0,0,0,0,2,0,0.05,0.12,a,,14,2026-12-07
-125,Georginio,Rutter,Georginio,Brighton,Attack,415,4,0,2,3,1,0,1.18,1.04,a,,14,2026-12-07
-111,Jason,Steele,Steele,Brighton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-328,Pascal,Struijk,Struijk,Brighton,Defender,380,4,0,0,3,0,2,0.64,0.13,a,,14,2026-12-07
-120,Michael,Svoboda,Svoboda,Brighton,Defender,95,1,0,0,0,1,0,0.01,0.03,a,,14,2026-12-07
-137,Stefanos,Tzimas,Tzimas,Brighton,Attack,0,0,0,0,0,0,0,0.0,0.0,d,Lack of match fitness - 25% chance of playing,14,2026-12-07
-109,Bart,Verbruggen,Verbruggen,Brighton,Goalkeeper,1260,14,0,0,9,10,0,0.0,0.23,a,,14,2026-12-07
-504,Luka,Vušković,Vuskovic,Brighton,Defender,1200,14,1,2,9,10,2,1.58,0.42,a,,14,2026-12-07
-133,Tom,Watson,Watson,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City on loan for the rest of the season,14,2026-12-07
-130,Mats,Wieffer,Wieffer,Brighton,Defender,259,2,0,0,1,4,1,0.23,0.22,a,,14,2026-12-07
-605,Malick,Yalcouyé,Yalcouyé,Brighton,Midfield,322,3,2,0,1,4,0,1.46,0.62,i,Unspecified injury - Unknown return date,14,2026-12-07
-135,Zadok,Yohanna,Yohanna,Brighton,Midfield,12,0,0,0,0,0,0,0.0,0.03,i,Unspecified injury - Unknown return date,14,2026-12-07
-118,Igor Julio,dos Santos de Paulo,Igor,Brighton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burnley permanently,14,2026-12-07
-151,Josh,Acheampong,Acheampong,Chelsea,Defender,855,9,0,1,3,16,1,0.23,0.1,a,,14,2026-12-07
-157,Estêvão,Almeida de Oliveira Gonçalves,Estêvão,Chelsea,Midfield,276,2,2,0,1,6,0,0.64,0.87,a,,14,2026-12-07
-561,Aaron,Anselmino,Anselmino,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Thigh injury - Unknown return date,14,2026-12-07
-146,Benoît,Badiashile Mukinayi,B.Badiashile,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Napoli on loan for the rest of the season,14,2026-12-07
-568,Valentín,Barco,Barco,Chelsea,Midfield,131,1,0,1,0,3,1,0.58,0.23,a,,14,2026-12-07
-158,Jamie,Bynoe-Gittens,Gittens,Chelsea,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-159,Moisés,Caicedo Corozo,Caicedo,Chelsea,Midfield,731,9,1,1,3,8,2,0.19,0.64,a,,14,2026-12-07
-143,Trevoh,Chalobah,Chalobah,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Como permanently,14,2026-12-07
-583,Pep,Chavarría,Chavarria,Chelsea,Defender,727,7,0,1,1,13,0,0.1,0.62,a,,14,2026-12-07
-170,Emmanuel,Emegha,Emegha,Chelsea,Attack,230,2,4,0,0,6,1,3.14,0.0,a,,14,2026-12-07
-145,Wesley,Fofana,Fofana,Chelsea,Defender,637,8,0,1,1,14,3,0.19,0.13,a,,14,2026-12-07
-168,Marc,Guiu Paz,Marc Guiu,Chelsea,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RB Leipzig permanently,14,2026-12-07
-144,Malo,Gusto,Gusto,Chelsea,Defender,400,4,0,0,0,9,0,0.2,0.46,a,,14,2026-12-07
-148,Jorrel,Hato,Hato,Chelsea,Defender,412,6,0,3,2,9,0,0.01,0.23,i,Back injury - Unknown return date,14,2026-12-07
-101,Jordan,Henderson,Henderson,Chelsea,Midfield,659,7,2,1,1,15,1,0.48,0.65,a,,14,2026-12-07
-142,Reece,James,James,Chelsea,Defender,292,3,0,0,0,7,1,0.33,0.26,i,Knee injury - Unknown return date,14,2026-12-07
-165,João Pedro,Junqueira de Jesus,João Pedro,Chelsea,Attack,521,6,5,3,1,10,1,3.05,0.31,i,Thigh injury - Unknown return date,14,2026-12-07
-141,Filip,Jörgensen,Jörgensen,Chelsea,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RC Strasbourg on loan for the rest of the season,14,2026-12-07
-200,Maxence,Lacroix,Lacroix,Chelsea,Defender,634,7,0,1,1,13,1,0.4,0.22,i,Hamstring injury - Unknown return date,14,2026-12-07
-161,Roméo,Lavia,Lavia,Chelsea,Midfield,802,10,1,1,2,17,2,0.96,0.24,a,,14,2026-12-07
-156,Pedro,Lomba Neto,Neto,Chelsea,Midfield,1026,12,3,4,3,17,4,2.0,2.11,a,,14,2026-12-07
-163,Dário,Luís Essugo,D.Essugo,Chelsea,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RC Strasbourg on loan for the rest of the season,14,2026-12-07
-140,Robert,Lynch Sánchez,Sánchez,Chelsea,Goalkeeper,90,1,0,0,0,2,0,0.0,0.01,u,Has joined Como on loan for the rest of the season,14,2026-12-07
-28,Emiliano,Martínez Romero,Martinez,Chelsea,Goalkeeper,884,10,0,0,2,19,1,0.0,0.04,a,,14,2026-12-07
-169,Shumaira,Mheuka,Mheuka,Chelsea,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-662,Mahdi,Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,Midfield,3,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-07
-152,Marco,Palestra,Palestra,Chelsea,Defender,255,3,0,0,2,3,0,0.12,0.16,a,,14,2026-12-07
-154,Cole,Palmer,Palmer,Chelsea,Midfield,1230,14,3,5,3,24,3,3.23,1.8,a,,14,2026-12-07
-560,Mike,Penders,Penders,Chelsea,Goalkeeper,285,3,0,0,1,3,1,0.0,0.0,a,,14,2026-12-07
-164,Geovany,Quenda,Quenda,Chelsea,Midfield,133,1,0,0,1,3,0,0.13,0.03,a,,14,2026-12-07
-40,Morgan,Rogers,Rogers,Chelsea,Midfield,1240,14,5,2,3,24,3,3.79,2.15,a,,14,2026-12-07
-149,Levi,Samuels Colwill,Colwill,Chelsea,Defender,1050,12,1,0,3,19,3,0.55,0.36,a,,14,2026-12-07
-150,Mamadou,Sarr,M.Sarr,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Real Sociedad on loan for the rest of the season,14,2026-12-07
-669,Teddy,Sharman-Lowe,Sharman-Lowe,Chelsea,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-670,Olutayo,Subuloye,Subuloye,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-136,Danny,Welbeck,Welbeck,Chelsea,Attack,271,3,0,0,1,3,0,0.38,0.2,a,,14,2026-12-07
-182,Aurèle,Amenda,Amenda,Coventry,Defender,360,4,0,0,0,10,1,0.02,0.39,i,Calf injury - Unknown return date,14,2026-12-07
-192,Kai,Andrews,Andrews,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Oxford United on loan for the rest of the season,14,2026-12-07
-492,Taiwo,Awoniyi,Awoniyi,Coventry,Attack,487,6,2,0,0,15,0,2.9,0.05,i,Ankle injury - Unknown return date,14,2026-12-07
-197,Norman,Bassette,Bassette,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined KVC Westerlo on loan for the rest of the season,14,2026-12-07
-623,Dan,Bentley,Bentley,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-178,Jake,Bidwell,Bidwell,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-191,Raphael,Borges Rodrigues,Borges Rodrigues,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burton Albion on loan for the rest of the season,14,2026-12-07
-181,Miguel,Brau,Brau,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Academico de Viseu on loan for the rest of the season,14,2026-12-07
-599,Sidiki,Cherif,Cherif,Coventry,Attack,372,4,1,1,1,8,0,0.57,0.02,a,,14,2026-12-07
-176,Jay,Dasilva,Dasilva,Coventry,Defender,1029,11,1,1,1,22,2,0.53,0.78,a,,14,2026-12-07
-171,Oliver,Dovin,Dovin,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,not included in squad.,14,2026-12-07
-187,Josh,Eccles,Eccles,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-07
-655,Yann,Gboho,Gboho,Coventry,Midfield,360,5,1,0,1,9,0,0.54,0.25,a,,14,2026-12-07
-184,Matt,Grimes,Grimes,Coventry,Midfield,958,11,0,0,2,20,1,0.17,0.46,a,,14,2026-12-07
-584,Gustavo,Hamer,Hamer,Coventry,Midfield,180,1,0,0,0,5,1,0.1,0.46,a,,14,2026-12-07
-177,Kaine,Kesler-Hayden,Kesler-Hayden,Coventry,Defender,3,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-07
-174,Liam,Kitching,Kitching,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield United on loan for the rest of the season,14,2026-12-07
-179,Joel,Latibeaudiere,Latibeaudiere,Coventry,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-196,Jahnoah,Markelo,Markelo,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Shabab Al-Ahli Dubai permanently,14,2026-12-07
-186,Ephron,Mason-Clark,Mason-Clark,Coventry,Midfield,367,5,0,0,1,5,0,0.55,0.44,a,,14,2026-12-07
-656,Stephen,Mfuni,Mfuni,Coventry,Defender,667,7,1,0,2,13,0,0.61,0.42,a,,14,2026-12-07
-104,Frank,Onyeka,Onyeka,Coventry,Midfield,473,5,0,0,1,11,0,0.14,0.24,a,,14,2026-12-07
-91,Ethan,Pinnock,Pinnock,Coventry,Defender,1092,12,0,0,2,24,2,0.35,0.24,a,,14,2026-12-07
-183,Jack,Rudoni,Rudoni,Coventry,Midfield,1062,13,4,3,3,19,1,3.34,2.18,a,,14,2026-12-07
-110,Carl,Rushworth,Rushworth,Coventry,Goalkeeper,1260,14,0,1,2,27,0,0.0,0.03,a,,14,2026-12-07
-185,Tatsuhiro,Sakamoto,Sakamoto,Coventry,Midfield,731,8,2,0,1,16,1,0.81,0.64,a,,14,2026-12-07
-189,George,Shepherd,Shepherd,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-195,Ellis,Simms,Simms,Coventry,Attack,143,1,1,0,0,4,0,0.4,0.01,a,,14,2026-12-07
-190,Loum,Tchaouna,Tchaouna,Coventry,Midfield,215,2,0,0,0,3,0,0.39,0.18,a,,14,2026-12-07
-173,Bobby,Thomas,Thomas,Coventry,Defender,1036,12,0,0,3,21,0,0.63,0.81,a,,14,2026-12-07
-194,Brandon,Thomas-Asante,Thomas-Asante,Coventry,Attack,709,7,2,3,3,14,0,2.91,0.13,a,,14,2026-12-07
-188,Victor,Torp,Torp,Coventry,Midfield,476,5,0,1,1,11,1,0.4,0.66,a,,14,2026-12-07
-172,Ben,Wilson,Wilson,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-180,Luke,Woolfenden,Woolfenden,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-193,Haji,Wright,Wright,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Lack of match fitness - Unknown return date,14,2026-12-07
-575,Caleb,Yirenkyi,Yirenkyi,Coventry,Midfield,647,8,0,0,3,12,3,0.15,0.2,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-175,Milan,van Ewijk,van Ewijk,Coventry,Defender,1142,13,0,1,1,27,2,0.03,0.62,a,,14,2026-12-07
-633,Honest,Ahanor,Ahanor,Crystal Palace,Defender,160,2,0,0,0,7,0,0.0,0.01,a,,14,2026-12-07
-199,Walter,Benítez,Benitez,Crystal Palace,Goalkeeper,450,5,0,0,1,11,0,0.0,0.0,a,,14,2026-12-07
-203,Jaydee,Canvot,Canvot,Crystal Palace,Defender,917,10,0,0,1,24,2,0.05,0.17,a,,14,2026-12-07
-220,Rio,Cardines,Cardines,Crystal Palace,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Bristol City on loan for the rest of the season,14,2026-12-07
-643,Ben,Chilwell,Chilwell,Crystal Palace,Defender,145,1,1,0,1,3,2,0.27,0.04,a,,14,2026-12-07
-215,Justin,Devenny,Devenny,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City permanently,14,2026-12-07
-153,Axel,Disasi,Disasi,Crystal Palace,Defender,679,8,0,1,0,22,0,0.6,0.15,a,,14,2026-12-07
-218,Cheick,Doucouré,Doucouré,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-221,Joél,Drakes-Thomas,Drakes-Thomas,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-216,Romain,Esse,Esse,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Millwall on loan for the rest of the season,14,2026-12-07
-217,Matheus,França de Oliveira,M.França,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Alverca on loan for the rest of the season,14,2026-12-07
-595,Zavier,Gozo,Gozo,Crystal Palace,Midfield,36,0,0,0,0,2,0,0.44,0.03,a,,14,2026-12-07
-42,Evann,Guessand,Guessand,Crystal Palace,Midfield,146,1,0,0,0,5,0,0.14,0.27,a,,14,2026-12-07
-198,Dean,Henderson,Henderson,Crystal Palace,Goalkeeper,810,9,0,0,0,24,0,0.0,0.0,a,,14,2026-12-07
-212,Will,Hughes,Hughes,Crystal Palace,Midfield,44,0,0,0,0,4,0,0.0,0.04,a,,14,2026-12-07
-214,Daichi,Kamada,Kamada,Crystal Palace,Midfield,1218,14,1,3,1,32,2,1.39,0.92,a,,14,2026-12-07
-588,Anan,Khalaili,Khalaili,Crystal Palace,Defender,876,9,1,0,1,26,4,1.28,1.04,a,,14,2026-12-07
-213,Jefferson,Lerma Solís,Lerma,Crystal Palace,Midfield,405,4,1,0,0,11,3,1.02,0.06,a,,14,2026-12-07
-223,Jean-Philippe,Mateta,Mateta,Crystal Palace,Attack,309,5,3,0,2,7,0,3.19,0.05,a,,14,2026-12-07
-555,Remi,Matthews,Matthews,Crystal Palace,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-241,Dwight,McNeil,McNeil,Crystal Palace,Midfield,536,6,0,0,1,18,0,0.71,0.56,a,,14,2026-12-07
-207,Oscar,Mingueza,Mingueza,Crystal Palace,Defender,321,4,0,0,0,9,1,0.0,0.13,a,,14,2026-12-07
-204,Tyrick,Mitchell,Mitchell,Crystal Palace,Defender,1098,13,2,0,1,29,0,0.79,1.08,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-224,Eddie,Nketiah,Nketiah,Crystal Palace,Attack,316,3,1,1,0,12,0,2.15,0.63,a,,14,2026-12-07
-647,Darío,Osorio,Osorio,Crystal Palace,Midfield,158,1,0,3,1,2,1,0.33,0.34,a,,14,2026-12-07
-211,Yéremy,Pino Santos,Yeremy,Crystal Palace,Midfield,906,12,3,4,3,18,6,2.22,1.93,a,,14,2026-12-07
-219,Jesurun,Rak-Sakyi,J.Rak-Sakyi,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has joined  Kasimpasa on loan for the rest of the seaon.,14,2026-12-07
-206,Chadi,Riad Dnanou,Chadi Riad,Crystal Palace,Defender,72,1,0,0,0,2,0,0.0,0.01,i,Knee injury - Unknown return date,14,2026-12-07
-202,Chris,Richards,Richards,Crystal Palace,Defender,1260,14,0,0,1,35,2,0.26,0.13,a,,14,2026-12-07
-208,Ismaïla,Sarr,Sarr,Crystal Palace,Midfield,15,0,0,0,0,0,0,0.0,0.01,i,Groin injury - Expected back 13 Dec,14,2026-12-07
-205,Borna,Sosa,Sosa,Crystal Palace,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Cologne on loan for the rest of the season,14,2026-12-07
-222,Jørgen,Strand Larsen,Strand Larsen,Crystal Palace,Attack,712,8,3,2,1,22,1,2.6,0.57,a,,14,2026-12-07
-644,Quinten,Timber,Timber,Crystal Palace,Midfield,598,7,0,2,1,20,0,0.49,0.4,a,,14,2026-12-07
-577,Takehiro,Tomiyasu,Tomiyasu,Crystal Palace,Defender,189,2,0,0,0,5,0,0.0,0.03,d,Calf injury - 50% chance of playing,14,2026-12-07
-225,Christantus,Uche,Uche,Crystal Palace,Attack,0,0,0,0,0,0,0,0.0,0.0,u,has returned to Getafe CF,14,2026-12-07
-210,Adam,Wharton,Wharton,Crystal Palace,Midfield,1240,14,1,1,1,33,3,0.58,1.53,a,,14,2026-12-07
-243,Carlos,Alcaraz Durán,Alcaraz,Everton,Midfield,23,0,0,0,0,0,1,0.2,0.02,a,,14,2026-12-07
-244,Harrison,Armstrong,Armstrong,Everton,Midfield,993,11,0,1,4,14,3,0.99,0.79,a,,14,2026-12-07
-235,Adam,Aznou,Aznou,Everton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season,14,2026-12-07
-249,Thierno,Barry,Barry,Everton,Attack,1180,14,7,2,4,18,0,9.24,0.51,a,,14,2026-12-07
-230,Jarrad,Branthwaite,Branthwaite,Everton,Defender,1159,13,0,1,4,17,1,1.18,0.25,a,,14,2026-12-07
-236,Kiernan,Dewsbury-Hall,Dewsbury-Hall,Everton,Midfield,1231,14,4,2,4,18,2,3.15,1.67,a,,14,2026-12-07
-245,Tyler,Dibling,Dibling,Everton,Midfield,276,3,0,1,0,4,1,0.33,0.61,a,,14,2026-12-07
-239,James,Garner,Garner,Everton,Midfield,1132,13,0,0,3,17,4,0.77,1.57,a,,14,2026-12-07
-242,Tyrique,George,George,Everton,Midfield,705,8,1,1,3,10,1,0.57,1.19,a,,14,2026-12-07
-248,Norberto Bercique,Gomes Betuncal,Beto,Everton,Attack,31,0,0,0,0,0,0,0.09,0.0,u,Has joined Fiorentina permanently,14,2026-12-07
-654,Braiden,Graham,Graham,Everton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-238,Jack,Grealish,Grealish,Everton,Midfield,617,6,0,0,1,11,2,0.28,1.84,a,,14,2026-12-07
-247,Hayden,Hackney,Hackney,Everton,Midfield,427,4,0,1,1,6,0,0.17,0.49,a,,14,2026-12-07
-209,Brennan,Johnson,Johnson,Everton,Midfield,436,5,0,0,2,6,3,1.16,0.39,a,,14,2026-12-07
-231,Michael,Keane,Keane,Everton,Defender,323,3,0,0,0,7,0,0.18,0.02,a,,14,2026-12-07
-228,Tom,King,King,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-649,Ainsley,Maitland-Niles,Maitland-Niles,Everton,Defender,374,5,1,1,2,5,0,0.06,0.75,a,,14,2026-12-07
-233,Vitalii,Mykolenko,Mykolenko,Everton,Defender,1153,13,0,1,4,17,4,0.23,0.81,a,,14,2026-12-07
-21,Christian,Nørgaard,Nørgaard,Everton,Midfield,10,0,0,0,0,2,1,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-07
-232,Jake,O'Brien,O'Brien,Everton,Defender,486,5,1,0,1,9,0,0.51,0.09,a,,14,2026-12-07
-234,Nathan,Patterson,Patterson,Everton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Torino permanently,14,2026-12-07
-226,Jordan,Pickford,Pickford,Everton,Goalkeeper,1260,14,0,0,4,19,0,0.0,0.04,a,,14,2026-12-07
-676,George,Pickford,G. Pickford,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-246,Merlin,Röhl,Röhl,Everton,Midfield,836,10,0,0,2,14,1,0.1,0.41,a,,14,2026-12-07
-229,James,Tarkowski,Tarkowski,Everton,Defender,939,11,1,1,4,14,2,0.18,0.11,a,,14,2026-12-07
-227,Mark,Travers,Travers,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-650,David,Affengruber,Affengruber,Fulham,Defender,990,11,0,0,3,11,2,0.64,0.24,a,,14,2026-12-07
-253,Joachim,Andersen,Andersen,Fulham,Defender,190,2,0,0,0,5,1,0.0,0.1,i,Unspecified injury - Unknown return date,14,2026-12-07
-257,Calvin,Bassey,Bassey,Fulham,Defender,1260,14,0,1,3,18,5,0.47,0.17,s,Suspended until 19 Dec,14,2026-12-07
-265,Sander,Berge,Berge,Fulham,Midfield,1096,12,0,1,3,15,1,0.74,0.63,a,,14,2026-12-07
-264,Oscar,Bobb,Bobb,Fulham,Midfield,805,11,1,1,7,8,0,2.13,1.76,i,Groin injury - Expected back 16 Jan,14,2026-12-07
-266,Tom,Cairney,Cairney,Fulham,Midfield,91,0,0,0,0,1,1,0.05,0.18,a,,14,2026-12-07
-258,Timothy,Castagne,Castagne,Fulham,Defender,823,10,0,2,5,9,2,0.81,0.97,a,,14,2026-12-07
-580,Shea,Charles,Charles,Fulham,Midfield,1081,12,0,1,4,13,3,0.76,1.45,a,,14,2026-12-07
-255,Jorge,Cuenca Barreno,J.Cuenca,Fulham,Defender,90,1,0,0,0,3,0,0.0,0.03,a,,14,2026-12-07
-610,Luc,De Fougerolles,De Fougerolles,Fulham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,has joined  Real Salt Lake on loan for the rest of the seaon.,14,2026-12-07
-569,Gonzalo,García,Gonzalo,Fulham,Attack,910,11,1,0,6,9,0,4.05,0.79,a,,14,2026-12-07
-261,Alex,Iwobi,Iwobi,Fulham,Midfield,1058,13,1,1,5,14,1,1.69,3.17,a,,14,2026-12-07
-674,Dino,Kaiser,Kaiser,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-268,Josh,King,King,Fulham,Midfield,1063,13,2,2,6,12,3,2.38,1.39,d,Ankle injury - 75% chance of playing,14,2026-12-07
-272,Jonah,Kusi-Asare,Kusi-Asare,Fulham,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-635,Hugo,Larsson,Larsson,Fulham,Midfield,203,2,1,0,1,5,0,0.73,0.32,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-251,Benjamin,Lecomte,Lecomte,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-07
-250,Bernd,Leno,Leno,Fulham,Goalkeeper,1260,14,0,0,3,18,1,0.0,0.0,a,,14,2026-12-07
-252,Alfie,McNally,McNally,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined York City on loan for the rest of the season,14,2026-12-07
-636,Manuel Ángel,Morán Ibáñez,Ángel,Fulham,Midfield,19,0,0,0,0,2,1,0.0,0.0,a,,14,2026-12-07
-271,Rodrigo,Muniz Carvalho,Muniz,Fulham,Attack,429,4,4,1,0,10,2,2.46,0.29,a,,14,2026-12-07
-570,César,Palacios,Palacios,Fulham,Midfield,382,4,1,1,0,9,1,1.06,0.15,a,,14,2026-12-07
-270,Harrison,Reed,Reed,Fulham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-254,Antonee,Robinson,Robinson,Fulham,Defender,1019,11,0,1,3,14,1,0.41,0.75,a,,14,2026-12-07
-263,Kevin,Santos Lopes de Macedo,Kevin,Fulham,Midfield,151,0,0,0,0,5,0,0.3,0.43,a,,14,2026-12-07
-269,Ryan,Sessegnon,Sessegnon,Fulham,Defender,402,5,1,0,0,7,1,0.43,0.55,d,Thigh injury - 75% chance of playing,14,2026-12-07
-262,Emile,Smith Rowe,Smith Rowe,Fulham,Midfield,41,0,0,0,0,2,1,0.06,0.02,i,Hip injury - Expected back 12 Dec,14,2026-12-07
-256,Kenny,Tete,Tete,Fulham,Defender,435,4,1,0,0,8,1,0.26,0.34,a,,14,2026-12-07
-626,Macaulay,Zepa,Zepa,Fulham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-279,Semi,Ajayi,Ajayi,Hull,Defender,1211,14,1,0,6,13,2,1.11,0.05,a,,14,2026-12-07
-296,David,Akintola,Akintola,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Omonoia FC permanently,14,2026-12-07
-632,Ilyas,Ansah,Ansah,Hull,Attack,25,0,0,0,0,2,0,0.0,0.0,a,,14,2026-12-07
-286,Mohamed,Belloumi,Belloumi,Hull,Midfield,959,11,4,4,5,9,1,3.04,1.51,a,,14,2026-12-07
-299,Mason,Burstow,Burstow,Hull,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield Wednesday on loan for the rest of the season,14,2026-12-07
-274,Jack,Butland,Butland,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-275,Harvey,Cartwright,Cartwright,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Grimsby Town on loan for the rest of the season,14,2026-12-07
-617,Mohamed-Ali,Cho,Cho,Hull,Midfield,314,3,1,0,1,4,0,1.11,0.92,a,,14,2026-12-07
-280,Lewie,Coyle,Coyle,Hull,Defender,905,12,0,0,4,11,2,0.31,0.1,a,,14,2026-12-07
-289,Matt,Crooks,Crooks,Hull,Midfield,618,8,0,0,3,10,7,0.18,0.19,a,,14,2026-12-07
-298,Enis,Destan,Destan,Hull,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Konyaspor permanently,14,2026-12-07
-288,Kieran,Dowell,Dowell,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-281,Cody,Drameh,Drameh,Hull,Defender,65,0,0,0,0,0,0,0.05,0.0,u,Has joined Genoa permanently,14,2026-12-07
-277,John,Egan,Egan,Hull,Defender,1022,12,0,0,4,12,2,0.35,0.2,a,,14,2026-12-07
-340,Joe,Gelhardt,Gelhardt,Hull,Midfield,128,1,1,0,0,2,0,1.24,0.08,i,Thigh injury - Expected back 14 Dec,14,2026-12-07
-282,Ryan,Giles,Giles,Hull,Defender,867,9,0,1,4,10,1,0.02,0.69,a,,14,2026-12-07
-589,Lucas,Gourna-Douath,Gourna-Douath,Hull,Midfield,432,4,1,1,3,1,4,0.2,0.3,a,,14,2026-12-07
-297,Darko,Gyabi,Gyabi,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,d,Thigh injury - 75% chance of playing,14,2026-12-07
-585,Lucas,Herrington,Herrington,Hull,Defender,443,4,0,0,0,7,1,0.02,0.06,a,,14,2026-12-07
-574,Jens,Hjertø-Dahl,Hjertø-Dahl,Hull,Midfield,56,0,0,0,0,0,0,0.13,0.01,a,,14,2026-12-07
-278,Charlie,Hughes,Hughes,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-240,Tim,Iroegbunam,Iroegbunam,Hull,Midfield,405,4,1,1,0,5,1,0.52,0.16,i,Hamstring injury - Unknown return date,14,2026-12-07
-283,Matty,Jacob,Jacob,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Newport County on loan until January,14,2026-12-07
-293,Abu,Kamara,Kamara,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Portsmouth permanently,14,2026-12-07
-276,Thimothée,Lo-Tutala,Lo-Tutala,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Colchester United on loan for the rest of the season,14,2026-12-07
-291,Eliot,Matazo,Matazo,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-295,Oli,McBurnie,McBurnie,Hull,Attack,1149,13,6,4,5,12,5,4.26,0.41,a,,14,2026-12-07
-284,Cathal,McCarthy,McCarthy,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-285,Paddy,McNair,McNair,Hull,Defender,27,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-586,Nobel,Mendy,Mendy,Hull,Defender,879,11,1,1,4,9,4,0.7,0.01,a,,14,2026-12-07
-287,Liam,Millar,Millar,Hull,Midfield,50,0,1,0,0,0,1,0.58,0.0,u,Has joined Birmingham on loan for the rest of the season,14,2026-12-07
-563,Hidemasa,Morita,Morita,Hull,Midfield,106,1,0,0,0,0,0,0.0,0.01,i,Groin injury - Unknown return date,14,2026-12-07
-645,Christos,Mouzakitis,Mouzakitis,Hull,Midfield,18,0,0,0,0,2,0,0.0,0.01,a,,14,2026-12-07
-638,Brooke,Norton-Cuffy,Norton-Cuffy,Hull,Defender,348,3,0,0,1,4,3,0.1,0.03,a,,14,2026-12-07
-273,Dillon,Phillips,Phillips,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-290,Regan,Slater,Slater,Hull,Midfield,1210,14,1,2,6,12,2,0.55,1.11,a,,14,2026-12-07
-576,Elliot,Stroud,Stroud,Hull,Midfield,700,10,0,1,3,8,3,0.18,0.32,d,Calf injury - 25% chance of playing,14,2026-12-07
-556,Matt,Targett,Targett,Hull,Defender,5,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-07
-642,Sorba,Thomas,Thomas,Hull,Midfield,552,6,1,1,2,7,1,0.79,0.89,a,,14,2026-12-07
-572,Konstantinos,Tzolakis,Tzolakis,Hull,Goalkeeper,1260,14,0,0,5,14,1,0.0,0.0,a,,14,2026-12-07
-637,Robinio,Vaz,Vaz,Hull,Attack,50,0,0,0,0,0,0,0.0,0.01,a,,14,2026-12-07
-294,Óscar,Zambrano,Zambrano,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-292,Abdülkadir,Ömür,Ömür,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-320,Chuba,Akpom,Akpom,Ipswich,Attack,124,0,1,0,0,5,0,1.3,0.0,a,,14,2026-12-07
-322,Ali,Al-Hamadi,Al-Hamadi,Ipswich,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield Wednesday on loan for the rest of the season,14,2026-12-07
-311,Wes,Burns,Burns,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City permanently,14,2026-12-07
-302,David,Button,Button,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-313,Jack,Clarke,Clarke,Ipswich,Midfield,450,3,2,2,0,6,2,1.3,0.59,a,,14,2026-12-07
-316,Emersonn,Correia da Silva,Emersonn,Ipswich,Attack,885,13,3,1,0,19,1,3.47,0.26,a,,14,2026-12-07
-305,Leif,Davis,Davis,Ipswich,Defender,1252,14,3,2,0,28,2,1.83,0.88,a,,14,2026-12-07
-259,Issa,Diop,Diop,Ipswich,Defender,1260,14,0,0,0,28,3,0.12,0.18,a,,14,2026-12-07
-591,Julio,Enciso,Enciso,Ipswich,Midfield,1158,14,2,3,0,27,4,2.68,2.67,a,,14,2026-12-07
-315,Abdul,Fatawu,Fatawu,Ipswich,Midfield,814,10,0,2,0,18,3,0.69,1.63,a,,14,2026-12-07
-640,Zian,Flemming,Flemming,Ipswich,Attack,293,1,2,0,0,5,2,1.92,0.05,a,,14,2026-12-07
-308,Darnell,Furlong,Furlong,Ipswich,Defender,107,1,0,0,0,3,0,0.0,0.0,d,Knee injury - 50% chance of playing,14,2026-12-07
-306,Jacob,Greaves,Greaves,Ipswich,Defender,544,6,0,0,0,15,1,0.02,0.09,a,,14,2026-12-07
-317,George,Hirst,Hirst,Ipswich,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City permanently,14,2026-12-07
-602,Cameron,Humphreys,Humphreys,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Huddersfield Town on loan for the rest of the season,14,2026-12-07
-307,Ben,Johnson,Johnson,Ipswich,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City on loan for the rest of the season,14,2026-12-07
-303,Cédric,Kipré,Kipré,Ipswich,Defender,2,0,0,0,0,1,0,0.02,0.0,a,,14,2026-12-07
-267,Saša,Lukić,Lukić,Ipswich,Midfield,829,10,0,1,0,17,4,0.02,0.52,a,,14,2026-12-07
-562,Daizen,Maeda,Maeda,Ipswich,Midfield,591,7,1,0,0,17,0,1.24,0.08,a,,14,2026-12-07
-310,Azor,Matusiwa,Matusiwa,Ipswich,Midfield,63,0,0,1,0,2,0,0.0,0.0,a,,14,2026-12-07
-323,Kasey,McAteer,McAteer,Ipswich,Midfield,42,0,0,0,0,0,0,0.05,0.0,a,,14,2026-12-07
-324,Anis,Mehmeti,Mehmeti,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-571,Florentino Ibrain,Morris Luís,Florentino,Ipswich,Midfield,550,6,2,0,0,12,0,0.48,0.25,a,,14,2026-12-07
-309,Marcelino,Núñez,Núñez,Ipswich,Midfield,140,2,0,0,0,4,0,0.03,0.05,a,,14,2026-12-07
-304,Dara,O'Shea,O'Shea,Ipswich,Defender,1260,14,1,0,0,28,0,0.5,0.42,a,,14,2026-12-07
-314,Chiedozie,Ogbene,Ogbene,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lincoln City on loan until January,14,2026-12-07
-592,Abdoul,Ouattara,Ouattara,Ipswich,Defender,897,10,1,3,0,17,2,0.29,0.53,a,,14,2026-12-07
-619,Exequiel,Palacios,Palacios,Ipswich,Midfield,868,10,0,0,0,20,1,0.02,0.44,i,Hamstring injury - Unknown return date,14,2026-12-07
-301,Alex,Palmer,Palmer,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-318,Jaden,Philogene,Philogene,Ipswich,Midfield,368,5,0,0,0,8,0,0.25,0.13,a,,14,2026-12-07
-564,Kjell,Scherpen,Scherpen,Ipswich,Goalkeeper,360,4,0,0,0,10,0,0.0,0.01,a,,14,2026-12-07
-319,Sam,Szmodics,Szmodics,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Derby County on loan for the rest of the season,14,2026-12-07
-312,Jack,Taylor,Taylor,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-321,Sindre,Walle Egeli,Walle Egeli,Ipswich,Attack,19,0,0,0,0,0,0,0.1,0.0,a,,14,2026-12-07
-300,Christian,Walton,Walton,Ipswich,Goalkeeper,900,10,0,0,0,18,1,0.0,0.04,a,,14,2026-12-07
-554,Kayne,van Oevelen,Van Oevelen,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Valencia on loan for the rest of the season,14,2026-12-07
-337,Brenden,Aaronson,Aaronson,Leeds,Midfield,379,3,1,0,2,5,0,0.23,0.06,a,,14,2026-12-07
-338,Ethan,Ampadu,Ampadu,Leeds,Midfield,1260,14,0,3,5,12,4,0.59,0.88,a,,14,2026-12-07
-345,Tanaka,Ao,Tanaka,Leeds,Midfield,907,12,0,2,5,9,2,1.87,0.16,a,,14,2026-12-07
-648,Jean-Mattéo,Bahoya,Bahoya,Leeds,Midfield,11,0,0,0,0,1,0,0.02,0.03,a,,14,2026-12-07
-641,Melvin,Bard,Bard,Leeds,Defender,161,1,0,0,0,3,0,0.0,0.04,a,,14,2026-12-07
-327,Jaka,Bijol,Bijol,Leeds,Defender,259,3,0,0,2,2,0,0.13,0.0,a,,14,2026-12-07
-330,Jayden,Bogle,Bogle,Leeds,Defender,1075,13,2,1,7,8,5,2.43,1.09,a,,14,2026-12-07
-333,Sebastiaan,Bornauw,Bornauw,Leeds,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Hamburg SV on loan for the rest of the season,14,2026-12-07
-625,Alex,Cairns,Cairns,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-346,Dominic,Calvert-Lewin,Calvert-Lewin,Leeds,Attack,1209,14,7,2,6,11,3,7.03,0.73,a,,14,2026-12-07
-604,Alfie,Cresswell,Cresswell,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-598,Nico,Elvedi,Elvedi,Leeds,Defender,1028,11,0,1,3,12,1,0.66,0.95,a,,14,2026-12-07
-341,Wilfried,Gnonto,Gnonto,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined ACF Fiorentina on loan for the rest of the season,14,2026-12-07
-344,Ilia,Gruev,Gruev,Leeds,Midfield,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-331,Gabriel,Gudmundsson,Gudmundsson,Leeds,Defender,893,11,0,2,4,7,2,0.21,0.64,a,,14,2026-12-07
-342,Jack,Harrison,Harrison,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined New England Revolution permanently,14,2026-12-07
-343,Daniel,James,James,Leeds,Midfield,161,1,0,0,0,2,0,0.41,0.05,i,Hamstring injury - Unknown return date,14,2026-12-07
-349,Mateo,Joseph Fernández-Regatillo,Mateo Joseph,Leeds,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-332,James,Justin,Justin,Leeds,Defender,1181,14,1,0,5,11,2,0.83,1.4,a,,14,2026-12-07
-603,Jayden,Lienou,Lienou,Leeds,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-339,Sean,Longstaff,Longstaff,Leeds,Midfield,402,5,2,1,3,5,2,1.08,0.61,a,,14,2026-12-07
-334,Tarik,Muharemović,Muharemović,Leeds,Defender,1260,14,0,2,5,12,1,0.85,0.31,a,,14,2026-12-07
-347,Lukas,Nmecha,Nmecha,Leeds,Attack,244,1,0,2,1,2,0,0.78,0.36,a,,14,2026-12-07
-336,Noah,Okafor,Okafor,Leeds,Midfield,735,10,4,0,4,7,1,1.4,0.71,d,Knock - 75% chance of playing,14,2026-12-07
-326,Lucas Estella,Perri,Perri,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Torino on loan for the rest of the season,14,2026-12-07
-348,Joël,Piroe,Piroe,Leeds,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Ham United on loan for the rest of the season,14,2026-12-07
-329,Joe,Rodon,Rodon,Leeds,Defender,218,3,0,0,1,2,0,0.1,0.06,a,,14,2026-12-07
-335,Anton,Stach,Stach,Leeds,Midfield,771,7,1,0,3,7,0,1.54,0.71,a,,14,2026-12-07
-385,James,Trafford,Trafford,Leeds,Goalkeeper,1260,14,0,0,5,12,0,0.0,0.02,a,,14,2026-12-07
-260,Harry,Wilson,Wilson,Leeds,Midfield,405,3,0,1,2,2,2,0.47,0.36,a,,14,2026-12-07
-629,Michael,Zetterer,Zetterer,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-579,Ronald,Araujo,Araujo,Liverpool,Defender,929,11,0,0,6,7,4,1.16,0.42,a,,14,2026-12-07
-376,Stefan,Bajčetić Maquieira,Bajcetic,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Celta Vigo permanently,14,2026-12-07
-627,Bradley,Barcola,Barcola,Liverpool,Midfield,809,10,1,4,5,9,4,2.84,1.65,s,Suspended until 19 Dec,14,2026-12-07
-350,Alisson,Becker,A.Becker,Liverpool,Goalkeeper,1260,14,0,0,5,15,1,0.0,0.01,a,,14,2026-12-07
-360,Conor,Bradley,Bradley,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Expected back 12 Dec,14,2026-12-07
-678,Luke,Chambers,Chambers,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-370,Federico,Chiesa,Chiesa,Liverpool,Midfield,2,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-382,Jayden,Danns,Danns,Liverpool,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-355,Harvey,Davies,Davies,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-380,Hugo,Ekitiké,Ekitiké,Liverpool,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-07
-383,Harvey,Elliott,Elliott,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Valencia on loan for the rest of the season,14,2026-12-07
-357,Jeremie,Frimpong,Frimpong,Liverpool,Defender,289,3,0,0,0,6,1,0.06,0.53,d,Illness - 75% chance of playing,14,2026-12-07
-367,Cody,Gakpo,Gakpo,Liverpool,Midfield,601,7,1,3,4,5,0,1.24,1.91,i,Calf injury - Expected back 12 Dec,14,2026-12-07
-359,Joe,Gomez,Gomez,Liverpool,Defender,26,0,0,0,0,2,0,0.1,0.0,a,,14,2026-12-07
-371,Ryan,Gravenberch,Gravenberch,Liverpool,Midfield,341,4,0,1,1,5,0,0.17,0.17,i,Foot injury - Unknown return date,14,2026-12-07
-379,Alexander,Isak,Isak,Liverpool,Attack,1074,13,7,1,6,9,1,7.5,0.64,a,,14,2026-12-07
-362,Jeremy,Jacquet,Jacquet,Liverpool,Defender,1222,14,0,0,5,15,2,0.89,0.36,a,,14,2026-12-07
-354,Vitezslav,Jaros,Jaros,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-373,Curtis,Jones,C.Jones,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Internazionale permanently,14,2026-12-07
-358,Milos,Kerkez,Kerkez,Liverpool,Defender,1119,12,0,0,4,14,3,0.19,0.56,a,,14,2026-12-07
-381,Lewis,Koumas,Koumas,Liverpool,Midfield,174,1,0,0,0,5,0,0.53,0.04,a,,14,2026-12-07
-363,Giovanni,Leoni,Leoni,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Expected back 12 Dec,14,2026-12-07
-361,Wellity,Lucky,Lucky,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-372,Alexis,Mac Allister,Mac Allister,Liverpool,Midfield,1007,11,1,1,4,10,5,1.38,1.34,s,Suspended until 19 Dec,14,2026-12-07
-351,Giorgi,Mamardashvili,Mamardashvili,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-378,James,McConnell,McConnell,Liverpool,Midfield,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-377,Victor,Munoz,Munoz,Liverpool,Midfield,656,7,3,2,1,11,3,1.71,0.64,a,,14,2026-12-07
-369,Rio,Ngumoha,Ngumoha,Liverpool,Midfield,406,4,1,1,1,7,0,1.07,1.89,a,,14,2026-12-07
-375,Trey,Nyoni,Nyoni,Liverpool,Midfield,360,2,0,0,0,8,2,0.27,0.37,a,,14,2026-12-07
-353,Armin,Pecsi,Pecsi,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season,14,2026-12-07
-365,Calvin,Ramsay,Ramsay,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined St Mirren on loan for the rest of the season,14,2026-12-07
-368,Dominik,Szoboszlai,Szoboszlai,Liverpool,Midfield,931,11,3,1,5,9,1,2.44,2.31,a,,14,2026-12-07
-364,Kostas,Tsimikas,Tsimikas,Liverpool,Defender,137,2,0,0,0,1,0,0.04,0.14,a,,14,2026-12-07
-374,Endo,Wataru,Endo,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-366,Florian,Wirtz,Wirtz,Liverpool,Midfield,1141,14,3,7,5,12,1,2.83,2.77,a,,14,2026-12-07
-352,Freddie,Woodman,Woodman,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-356,Virgil,van Dijk,Virgil,Liverpool,Defender,1260,14,0,0,5,15,3,0.75,0.52,a,,14,2026-12-07
-394,Max,Alleyne,Alleyne,Man City,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burnley on loan for the rest of the season,14,2026-12-07
-481,Elliot,Anderson,Anderson,Man City,Midfield,1130,13,1,1,4,16,3,0.58,1.92,a,,14,2026-12-07
-628,Allan,Andrade Elias,Allan,Man City,Midfield,41,0,0,0,0,0,0,0.02,0.04,a,,14,2026-12-07
-392,Rayan,Aït-Nouri,Aït-Nouri,Man City,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-386,Marcus,Bettinelli,Bettinelli,Man City,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-616,Ayyoub,Bouaddi,Bouaddi,Man City,Midfield,475,5,0,1,1,7,1,0.1,0.42,a,,14,2026-12-07
-622,Kaden,Braithwaite,Braithwaite,Man City,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-399,Rayan,Cherki,Cherki,Man City,Midfield,595,7,5,2,2,9,2,2.04,1.88,a,,14,2026-12-07
-400,Jérémy,Doku,Doku,Man City,Midfield,656,7,1,3,1,10,0,1.0,2.2,a,,14,2026-12-07
-384,Gianluigi,Donnarumma,Donnarumma,Man City,Goalkeeper,1260,14,0,0,4,17,2,0.0,0.0,a,,14,2026-12-07
-407,Claudio,Echeverri,Echeverri,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Benfica on loan for the rest of the season,14,2026-12-07
-155,Enzo,Fernández,Enzo,Man City,Midfield,837,10,3,0,5,11,2,2.49,1.59,a,,14,2026-12-07
-398,Phil,Foden,Foden,Man City,Midfield,488,5,1,2,0,7,1,2.53,1.81,a,,14,2026-12-07
-388,Marc,Guéhi,Guéhi,Man City,Defender,1080,13,1,1,4,14,2,0.95,0.89,a,,14,2026-12-07
-391,Joško,Gvardiol,Gvardiol,Man City,Defender,916,10,1,5,3,14,2,0.99,1.09,a,,14,2026-12-07
-411,Erling,Haaland,Haaland,Man City,Attack,1249,14,12,0,4,17,0,9.82,1.01,a,,14,2026-12-07
-402,Rodrigo 'Rodri',Hernandez Cascante,Rodrigo,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Barcelona permanently,14,2026-12-07
-393,Abdukodir,Khusanov,Khusanov,Man City,Defender,822,9,0,0,2,12,1,0.15,0.34,a,,14,2026-12-07
-406,Mateo,Kovačić,Kovačić,Man City,Midfield,173,2,0,1,0,2,0,0.24,0.26,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-395,Rico,Lewis,Lewis,Man City,Defender,101,1,0,0,0,2,0,0.17,0.03,a,,14,2026-12-07
-621,Ryan,McAidoo,McAidoo,Man City,Midfield,32,0,0,0,0,0,1,0.1,0.07,a,,14,2026-12-07
-410,Jeremy,Monga,Monga,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Swansea City on loan for the rest of the season,14,2026-12-07
-409,Divine,Mukasa,Mukasa,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has joined West Ham on loan for the rest of the seaon.,14,2026-12-07
-237,Iliman,Ndiaye,Ndiaye,Man City,Midfield,1034,13,0,5,3,14,1,2.08,1.97,a,,14,2026-12-07
-389,Matheus,Nunes,Matheus N.,Man City,Defender,783,8,0,0,3,9,0,0.15,0.66,a,,14,2026-12-07
-387,Nico,O'Reilly,O'Reilly,Man City,Defender,543,6,0,1,2,6,1,1.56,0.7,a,,14,2026-12-07
-408,Kalvin,Phillips,Phillips,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield United on loan for the rest of the season,14,2026-12-07
-404,Tijjani,Reijnders,Reijnders,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently,14,2026-12-07
-587,Gerónimo,Rulli,Rulli,Man City,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-653,Floyd,Samba,Samba,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-397,Antoine,Semenyo,Semenyo,Man City,Midfield,646,7,2,3,4,6,0,0.8,1.55,a,,14,2026-12-07
-396,Vitor,de Oliveira Nunes dos Reis,Vitor Reis,Man City,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-390,Rúben,dos Santos Gato Alves Dias,Rúben,Man City,Defender,1080,12,0,0,3,15,0,0.92,0.91,a,,14,2026-12-07
-424,Harry,Amass,Amass,Man United,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-131,Carlos,Baleba,Baleba,Man United,Midfield,232,3,0,0,0,6,0,0.14,0.05,i,Hamstring injury - Expected back 1 Feb,14,2026-12-07
-413,Altay,Bayındır,Bayindir,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Celta Vigo on loan for the rest of the season,14,2026-12-07
-426,Bruno,Borges Fernandes,B.Fernandes,Man United,Midfield,1170,13,5,4,0,27,3,4.93,3.38,a,,14,2026-12-07
-436,Toby,Collyer,Collyer,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Brom permanently,14,2026-12-07
-417,Diogo,Dalot Teixeira,Dalot,Man United,Defender,997,11,0,1,0,25,2,0.37,1.1,a,,14,2026-12-07
-325,Karl,Darlow,Darlow,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-431,Amad,Diallo,Amad,Man United,Midfield,471,7,0,0,0,13,0,1.48,0.54,a,,14,2026-12-07
-415,Patrick,Dorgu,Dorgu,Man United,Midfield,394,5,1,2,0,11,2,1.8,0.4,a,,14,2026-12-07
-434,Jack,Fletcher,J.Fletcher,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-438,Tyler,Fletcher,Fletcher,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-425,Tyler,Fredricson,Fredricson,Man United,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lausanne-Sport permanently,14,2026-12-07
-414,Tom,Heaton,Heaton,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-421,Ayden,Heaven,Heaven,Man United,Defender,278,2,0,0,0,8,2,0.12,0.05,a,,14,2026-12-07
-435,Shea,Lacey,Lacey,Man United,Midfield,66,0,0,0,0,2,0,0.13,0.14,a,,14,2026-12-07
-412,Senne,Lammens,Lammens,Man United,Goalkeeper,1260,14,0,0,0,30,0,0.0,0.04,a,,14,2026-12-07
-418,Harry,Maguire,Maguire,Man United,Defender,1089,12,0,1,0,24,5,0.86,0.6,d,Unspecified injury - 50% chance of playing,14,2026-12-07
-432,Kobbie,Mainoo,Mainoo,Man United,Midfield,832,9,0,1,0,20,1,0.51,0.84,d,Illness - 75% chance of playing,14,2026-12-07
-437,Bendito,Mantato,Bendito Mantato,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-419,Lisandro,Martínez,Martinez,Man United,Defender,791,10,0,0,0,17,2,0.29,0.88,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-422,Noussair,Mazraoui,Mazraoui,Man United,Defender,271,2,0,1,0,11,0,0.24,0.13,a,,14,2026-12-07
-427,Bryan,Mbeumo,Mbeumo,Man United,Midfield,1078,12,4,2,0,25,2,5.5,2.21,a,,14,2026-12-07
-430,Mason,Mount,Mount,Man United,Midfield,286,2,0,0,0,7,0,1.32,0.22,a,,14,2026-12-07
-162,Andrey,Nascimento dos Santos,Andrey Santos,Man United,Midfield,435,5,0,0,0,12,3,0.24,0.35,a,,14,2026-12-07
-441,Chido,Obi,Obi,Man United,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Willem II on loan for the rest of the season,14,2026-12-07
-429,Marcus,Rashford,Rashford,Man United,Midfield,352,4,0,0,1,3,0,0.78,0.43,i,Hip injury - Unknown return date,14,2026-12-07
-428,Matheus,Santos Carneiro da Cunha,Cunha,Man United,Midfield,872,10,3,4,1,19,0,2.45,1.52,a,,14,2026-12-07
-439,Benjamin,Sesko,Šeško,Man United,Attack,76,0,1,0,0,3,0,0.39,0.01,i,Shin injury - Unknown return date,14,2026-12-07
-423,Luke,Shaw,Shaw,Man United,Defender,605,7,1,1,0,10,2,0.63,0.75,d,Unspecified injury - 75% chance of playing,14,2026-12-07
-43,Youri,Tielemans,Tielemans,Man United,Midfield,963,13,1,1,0,22,1,1.07,1.27,a,,14,2026-12-07
-433,Manuel,Ugarte Ribeiro,Ugarte,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-420,Leny,Yoro,Yoro,Man United,Defender,630,9,0,0,0,22,1,0.18,0.39,i,Hamstring injury - Unknown return date,14,2026-12-07
-440,Joshua,Zirkzee,Zirkzee,Man United,Attack,300,2,1,0,0,7,1,1.11,0.58,a,,14,2026-12-07
-416,Matthijs,de Ligt,De Ligt,Man United,Defender,256,2,0,0,0,6,1,0.16,0.11,a,,14,2026-12-07
-458,Joelinton Cássio,Apolinário de Lira,Joelinton,Newcastle,Midfield,305,3,0,0,1,4,2,0.16,0.13,a,,14,2026-12-07
-559,Aladji,Bamba,Bamba,Newcastle,Midfield,34,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-07
-453,Harvey,Barnes,Barnes,Newcastle,Midfield,1246,14,6,3,3,20,1,4.71,1.53,a,,14,2026-12-07
-447,Sven,Botman,Botman,Newcastle,Defender,631,7,1,0,1,14,2,0.21,0.22,a,,14,2026-12-07
-448,Dan,Burn,Burn,Newcastle,Defender,632,7,0,0,2,6,3,0.46,0.22,a,,14,2026-12-07
-593,Amar,Dedic,Dedić,Newcastle,Defender,794,9,0,2,2,14,2,0.18,0.4,s,Suspended until 19 Dec,14,2026-12-07
-454,Anthony,Elanga,Elanga,Newcastle,Midfield,629,7,2,1,2,7,2,1.21,0.86,a,,14,2026-12-07
-634,Matias,Fernandez-Pardo,Fernandez-Pardo,Newcastle,Attack,328,4,0,0,0,10,0,0.62,0.26,a,,14,2026-12-07
-443,Mark,Gillespie,Gillespie,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-405,Nico,González Iglesias,N.Gonzalez,Newcastle,Midfield,592,8,0,1,3,9,3,0.05,0.64,a,,14,2026-12-07
-449,Lewis,Hall,Hall,Newcastle,Defender,1259,14,1,1,3,20,2,0.66,1.4,a,,14,2026-12-07
-567,Lukás,Hornícek,Horníček,Newcastle,Goalkeeper,1260,14,0,0,3,20,1,0.03,0.0,a,,14,2026-12-07
-444,Ewen,Jaouen,Jaouen,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-07
-450,Tino,Livramento,Livramento,Newcastle,Defender,183,2,0,1,1,2,1,0.02,0.01,d,Hamstring injury - 75% chance of playing,14,2026-12-07
-459,Lewis,Miley,L.Miley,Newcastle,Midfield,933,11,0,0,2,16,2,0.33,0.54,a,,14,2026-12-07
-659,Mason,Miley,Miley,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-665,Michael,Mills,Mills,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-451,Alex,Murphy,A.Murphy,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Kaiserslautern on loan for the rest of the season,14,2026-12-07
-457,Jacob,Murphy,J.Murphy,Newcastle,Midfield,531,6,1,1,1,10,3,0.34,1.17,a,,14,2026-12-07
-466,Sean,Neave,Neave,Newcastle,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Wolves on loan for the rest of the season,14,2026-12-07
-465,William,Osula,Osula,Newcastle,Attack,651,8,1,2,3,8,2,0.84,0.35,a,,14,2026-12-07
-663,Miodrag,Pivas,Pivas,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-442,Nick,Pope,Pope,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-456,Jacob,Ramsey,J.Ramsey,Newcastle,Midfield,368,3,1,0,2,3,3,0.42,0.31,a,,14,2026-12-07
-664,Vakhtang,Salia,Salia,Newcastle,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-446,Fabian,Schär,Schär,Newcastle,Defender,210,2,0,0,1,3,3,0.12,0.04,a,,14,2026-12-07
-609,Leo,Shahar,Shahar,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,u,has joined Arouca on loan for the rest of the seaon.,14,2026-12-07
-462,Sean,Steur,Steur,Newcastle,Midfield,372,4,0,0,2,6,0,0.06,0.12,d,Illness - 75% chance of playing,14,2026-12-07
-445,Malick,Thiaw,Thiaw,Newcastle,Defender,1075,12,1,1,2,19,1,0.6,1.0,a,,14,2026-12-07
-666,Kyran,Thompson,Thompson,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-461,Bazoumana,Touré,Touré,Newcastle,Midfield,118,0,1,0,0,3,0,0.37,0.28,a,,14,2026-12-07
-460,Joe,Willock,Willock,Newcastle,Midfield,844,11,2,2,4,13,0,2.6,0.46,a,,14,2026-12-07
-464,Yoane,Wissa,Wissa,Newcastle,Attack,761,8,1,1,2,12,4,3.48,0.19,a,,14,2026-12-07
-463,Nick,Woltemade,Woltemade,Newcastle,Attack,19,0,0,1,0,0,0,0.02,0.01,u,Has joined Juventus on loan for the rest of the season,14,2026-12-07
-477,Zach,Abbott,Abbott,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season,14,2026-12-07
-473,Ola,Aina,Aina,Nott'm Forest,Defender,441,6,0,0,1,7,3,0.06,0.54,a,,14,2026-12-07
-485,Dilane,Bakwa,Bakwa,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season,14,2026-12-07
-590,Steven,Benda,Benda,Nott'm Forest,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-479,Tyler,Bindon,Bindon,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Charlton Athletic on loan for the rest of the season,14,2026-12-07
-472,Murillo,Costa dos Santos,Murillo,Nott'm Forest,Defender,1259,14,0,1,2,18,4,1.4,0.72,a,,14,2026-12-07
-167,Liam,Delap,Delap,Nott'm Forest,Attack,910,11,3,1,1,14,5,3.18,0.77,a,,14,2026-12-07
-581,Ousmane,Diomande,Diomande,Nott'm Forest,Defender,523,6,0,0,1,7,1,0.27,0.02,a,,14,2026-12-07
-487,Nicolás,Domínguez,Dominguez,Nott'm Forest,Midfield,74,1,0,0,1,0,0,0.0,0.01,i,Muscular injury - Expected back 30 Dec,14,2026-12-07
-480,Morgan,Gibbs-White,Gibbs-White,Nott'm Forest,Midfield,1170,13,3,4,2,17,0,4.85,3.13,a,,14,2026-12-07
-482,Callum,Hudson-Odoi,Hudson-Odoi,Nott'm Forest,Midfield,56,0,0,0,0,0,0,0.2,0.09,a,,14,2026-12-07
-484,Omari,Hutchinson,Hutchinson,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season,14,2026-12-07
-493,Arnaud,Kalimuendo,Kalimuendo,Nott'm Forest,Attack,67,0,0,0,0,2,0,0.03,0.0,a,,14,2026-12-07
-468,John Victor,Maciel Furtado,John,Nott'm Forest,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-491,Igor Jesus,Maciel da Cruz,Igor Jesus,Nott'm Forest,Attack,526,5,2,0,1,5,2,2.14,0.14,a,,14,2026-12-07
-486,James,McAtee,McAtee,Nott'm Forest,Midfield,995,12,0,0,2,16,4,1.43,1.79,i,Hamstring injury - Expected back 2 Jan,14,2026-12-07
-679,Grady,McDonnell,McDonnell,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-471,Nikola,Milenković,Milenković,Nott'm Forest,Defender,720,8,0,0,1,11,2,0.21,0.14,a,,14,2026-12-07
-201,Daniel,Muñoz Mejía,Muñoz,Nott'm Forest,Defender,987,11,0,2,1,16,2,1.1,1.01,a,,14,2026-12-07
-483,Dan,Ndoye,Ndoye,Nott'm Forest,Midfield,735,11,2,0,2,11,2,2.68,1.38,a,,14,2026-12-07
-478,Luca,Netz,Netz,Nott'm Forest,Defender,97,0,0,0,0,1,1,0.0,0.03,a,,14,2026-12-07
-474,Jair,Paula da Cunha Filho,Jair Cunha,Nott'm Forest,Defender,1074,12,1,0,2,14,2,0.65,0.16,a,,14,2026-12-07
-476,Omar,Richards,O.Richards,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-470,Felipe,Rodrigues da Silva,Morato,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season,14,2026-12-07
-488,Ibrahim,Sangaré,I.Sangaré,Nott'm Forest,Midfield,203,1,0,0,0,3,1,0.09,0.08,a,,14,2026-12-07
-475,Nicolò,Savona,Savona,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-558,Xaver,Schlager,Schlager,Nott'm Forest,Midfield,1064,12,0,2,2,14,1,0.49,1.04,a,,14,2026-12-07
-467,Matz,Sels,Sels,Nott'm Forest,Goalkeeper,1260,14,0,0,2,18,0,0.0,0.07,a,,14,2026-12-07
-469,Neco,Williams,N.Williams,Nott'm Forest,Defender,1212,14,1,1,2,18,1,1.06,1.35,a,,14,2026-12-07
-490,Chris,Wood,Wood,Nott'm Forest,Attack,198,0,0,0,0,3,0,1.65,0.02,a,,14,2026-12-07
-489,Ryan,Yates,Yates,Nott'm Forest,Midfield,306,4,1,0,0,5,0,0.65,0.04,a,,14,2026-12-07
-546,Simon,Adingra,Adingra,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season,14,2026-12-07
-613,Jules,Ahoka,Ahoka,Sunderland,Midfield,471,4,0,0,3,4,1,0.38,0.24,a,,14,2026-12-07
-535,Omar,Alderete,Alderete,Sunderland,Defender,209,2,0,0,0,6,1,0.02,0.02,d,Illness - 75% chance of playing,14,2026-12-07
-551,Nilson,Angulo,N.Angulo,Sunderland,Midfield,591,8,1,1,2,12,3,0.79,0.33,a,,14,2026-12-07
-651,Juan,Angulo,J.Angulo,Sunderland,Attack,9,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-07
-532,Daniel,Ballard,Ballard,Sunderland,Defender,450,5,0,0,1,10,2,0.31,0.16,i,Hamstring injury - Unknown return date,14,2026-12-07
-550,Djiamgone Jocelin Ta,Bi,Jocelin.T,Sunderland,Midfield,25,0,0,0,0,1,0,0.0,0.03,a,,14,2026-12-07
-552,Brian,Brobbey,Brobbey,Sunderland,Attack,619,8,3,1,3,12,2,4.21,0.13,d,Muscular injury - 50% chance of playing,14,2026-12-07
-673,Alan,Browne,Browne,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-501,Kevin,Danso,Danso,Sunderland,Defender,556,7,0,0,1,14,1,0.3,0.22,a,,14,2026-12-07
-543,Habib,Diarra,Diarra,Sunderland,Midfield,70,0,0,1,0,1,0,0.03,0.16,d,Muscular injury - 50% chance of playing,14,2026-12-07
-531,Melker,Ellborg,Ellborg,Sunderland,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-646,Malick,Fofana,Fofana,Sunderland,Midfield,145,0,0,0,0,4,0,0.42,0.03,a,,14,2026-12-07
-538,Leo Fuhr,Hjelde,Hjelde,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season,14,2026-12-07
-534,Trai,Hume,Hume,Sunderland,Defender,1000,11,1,1,5,13,3,1.4,0.48,a,,14,2026-12-07
-553,Wilson,Isidor,Isidor,Sunderland,Attack,584,5,2,2,2,9,0,2.81,0.23,a,,14,2026-12-07
-677,Jenson,Jones,Jones,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-542,Enzo,Le Fée,E.Le Fée,Sunderland,Midfield,1021,12,3,1,4,16,1,3.99,1.95,i,Knee injury - Expected back 13 Dec,14,2026-12-07
-536,Reinildo,Mandava,Reinildo,Sunderland,Defender,1152,13,0,0,5,15,1,0.03,0.39,a,,14,2026-12-07
-540,Arthur,Masuaku,Masuaku,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Konyaspor permanently,14,2026-12-07
-541,Thomas,Meunier,Meunier,Sunderland,Defender,635,9,0,1,3,10,1,0.49,0.66,s,Suspended until 20 Dec,14,2026-12-07
-533,Nordi,Mukiele,Mukiele,Sunderland,Defender,1040,12,0,0,4,15,2,0.97,0.56,a,,14,2026-12-07
-547,Romaine,Mundle,Mundle,Sunderland,Midfield,1,0,0,0,0,0,0,0.17,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-612,Dayann,Méthalie,Methalie,Sunderland,Defender,108,1,0,0,0,7,1,0.03,0.01,a,,14,2026-12-07
-539,Luke,O'Nien,O'Nien,Sunderland,Defender,727,8,0,1,4,8,2,0.33,0.28,a,,14,2026-12-07
-530,Anthony,Patterson,Patterson,Sunderland,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Wrexham permanently,14,2026-12-07
-675,Tom,Proctor,Proctor,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-548,Chris,Rigg,Rigg,Sunderland,Midfield,430,5,0,0,2,9,1,0.42,0.25,a,,14,2026-12-07
-529,Robin,Roefs,Roefs,Sunderland,Goalkeeper,1260,14,0,0,5,21,0,0.0,0.05,a,,14,2026-12-07
-545,Noah,Sadiki,Sadiki,Sunderland,Midfield,1195,14,0,0,5,20,2,0.59,0.53,a,,14,2026-12-07
-537,Jenson,Seelt,Seelt,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Swansea City on loan for the rest of the season,14,2026-12-07
-549,Chemsdine,Talbi,Talbi,Sunderland,Midfield,462,5,0,0,3,4,0,0.54,0.49,a,,14,2026-12-07
-668,Tymur,Tutierov,Tutierov,Sunderland,Midfield,92,1,0,0,0,2,0,0.02,0.0,a,,14,2026-12-07
-544,Granit,Xhaka,Xhaka,Sunderland,Midfield,813,10,0,1,2,17,2,0.15,1.82,i,Calf injury - Unknown return date,14,2026-12-07
-147,Tosin,Adarabioyo,Tosin,Tottenham,Defender,75,1,0,0,0,1,0,0.0,0.02,a,,14,2026-12-07
-495,Brandon,Austin,Austin,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-516,Rodrigo,Bentancur,Bentancur,Tottenham,Midfield,586,6,0,0,3,9,1,0.5,0.2,a,,14,2026-12-07
-520,Lucas,Bergvall,Bergvall,Tottenham,Midfield,233,2,1,0,1,3,0,0.18,0.31,a,,14,2026-12-07
-509,Jun'ai,Byfield,Byfield,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-508,Ben,Davies,Davies,Tottenham,Defender,22,0,1,0,0,0,0,0.04,0.0,a,,14,2026-12-07
-497,Martin,Dubravka,Dubravka,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-525,Mateus,Fernandes,Fernandes,Tottenham,Midfield,694,8,0,1,5,5,3,0.38,1.04,a,,14,2026-12-07
-519,Conor,Gallagher,Gallagher,Tottenham,Midfield,470,5,1,0,2,5,3,1.43,0.33,a,,14,2026-12-07
-522,Archie,Gray,Gray,Tottenham,Midfield,894,10,1,0,3,11,2,0.57,0.76,a,,14,2026-12-07
-671,Luca,Gunter,Gunter,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-496,Antonín,Kinský,Kinsky,Tottenham,Goalkeeper,1260,14,0,0,6,13,0,0.0,0.0,a,,14,2026-12-07
-512,Mohammed,Kudus,Kudus,Tottenham,Midfield,832,8,1,3,5,6,1,1.53,1.25,a,,14,2026-12-07
-521,Dejan,Kulusevski,Kulusevski,Tottenham,Midfield,63,0,0,0,0,1,0,0.05,0.05,a,,14,2026-12-07
-515,James,Maddison,Maddison,Tottenham,Midfield,396,5,3,0,3,3,2,1.44,0.36,a,,14,2026-12-07
-401,Omar,Marmoush,Marmoush,Tottenham,Attack,833,10,1,1,6,8,0,1.18,0.42,a,,14,2026-12-07
-523,Mikey,Moore,Moore,Tottenham,Midfield,89,1,0,0,0,4,0,0.4,0.02,u,Has joined FC Köln on loan for the rest of the season,14,2026-12-07
-403,Sávio,Moreira de Oliveira,Sávio,Tottenham,Midfield,355,4,0,0,2,4,0,0.59,0.95,i,Hamstring injury - Unknown return date,14,2026-12-07
-578,Mykhailo,Mudryk,Mudryk,Tottenham,Midfield,16,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-07
-517,Wilson,Odobert,Odobert,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-524,Callum,Olusesi,Olusesi,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-507,Ashley,Phillips,Phillips,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Middlesbrough permanently,14,2026-12-07
-499,Pedro,Porro Sauceda,Pedro Porro,Tottenham,Defender,557,7,0,1,3,4,1,0.89,0.66,a,,14,2026-12-07
-502,Andrew,Robertson,Robertson,Tottenham,Defender,872,10,0,4,4,10,0,0.27,2.3,a,,14,2026-12-07
-500,Cristian,Romero,Romero,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently,14,2026-12-07
-510,James,Rowswell,Rowswell,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-07
-518,Pape Matar,Sarr,P.M.Sarr,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season,14,2026-12-07
-528,Dane,Scarlett,Scarlett,Tottenham,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leyton Orient permanently,14,2026-12-07
-498,Marcos,Senesi Barón,Senesi,Tottenham,Defender,313,3,0,0,1,4,0,0.0,0.15,a,,14,2026-12-07
-513,Xavi,Simons,Xavi,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-07
-526,Dominic,Solanke-Mitchell,Solanke,Tottenham,Attack,730,8,2,1,4,5,1,3.32,0.21,a,,14,2026-12-07
-505,Djed,Spence,Spence,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Internazionale permanently,14,2026-12-07
-514,Mathys,Tel,Tel,Tottenham,Midfield,477,6,1,0,3,4,0,0.66,0.53,i,Ankle injury - Unknown return date,14,2026-12-07
-455,Sandro,Tonali,Tonali,Tottenham,Midfield,1147,13,0,1,5,13,2,1.38,1.55,a,,14,2026-12-07
-506,Destiny,Udogie,Udogie,Tottenham,Defender,323,4,0,0,2,3,1,0.0,0.83,a,,14,2026-12-07
-494,Guglielmo,Vicario,Vicario,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season,14,2026-12-07
-601,Luca,Williams-Barnett,Williams-Barnett,Tottenham,Midfield,269,3,1,1,1,2,1,1.13,0.54,a,,14,2026-12-07
-527,Richarlison,de Andrade,Richarlison,Tottenham,Attack,67,1,0,0,0,3,0,0.0,0.0,u,not included in squad.,14,2026-12-07
-511,João Victor,de Souza Menezes,Souza,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Porto on loan for the rest of the season,14,2026-12-07
-112,Jan Paul,van Hecke,Van Hecke,Tottenham,Defender,1215,14,2,0,6,13,3,1.81,0.9,a,,14,2026-12-07
-503,Micky,van de Ven,Van de Ven,Tottenham,Defender,1006,11,0,0,5,9,4,0.75,0.27,a,,14,2026-12-07
+2,Kepa,Arrizabalaga Revuelta,Arrizabalaga,Arsenal,Goalkeeper,20,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+8,Riccardo,Calafiori,Calafiori,Arsenal,Defender,962,12,1,2,6,9,1,1.26,1.08,a,,14,2026-12-08
+20,Max,Dowman,Dowman,Arsenal,Midfield,49,0,0,0,0,0,0,0.0,0.11,a,,14,2026-12-08
+14,Eberechi,Eze,Eze,Arsenal,Midfield,511,5,2,1,1,4,0,1.64,0.61,a,,14,2026-12-08
+27,Gabriel,Fernando de Jesus,G.Jesus,Arsenal,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Barcelona permanently,14,2026-12-08
+23,Fábio,Ferreira Vieira,Fábio Vieira,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Hamburger SV permanently,14,2026-12-08
+452,Bruno,Guimarães Rodriguez Moura,Bruno G.,Arsenal,Midfield,685,8,2,0,4,8,2,1.15,0.67,a,,14,2026-12-08
+25,Viktor,Gyökeres,Gyökeres,Arsenal,Attack,326,2,0,1,2,0,1,1.39,1.14,a,,14,2026-12-08
+26,Kai,Havertz,Havertz,Arsenal,Attack,976,12,4,1,6,11,1,3.45,0.8,a,,14,2026-12-08
+9,Piero,Hincapié,Hincapie,Arsenal,Defender,231,1,0,0,0,2,0,0.02,0.11,a,,14,2026-12-08
+31,Ezri,Konsa Ngoyo,Konsa,Arsenal,Defender,1001,11,1,0,5,10,1,0.64,0.07,a,,14,2026-12-08
+7,Myles,Lewis-Skelly,Lewis-Skelly,Arsenal,Midfield,500,6,0,0,3,3,2,0.22,0.68,a,,14,2026-12-08
+16,Noni,Madueke,Madueke,Arsenal,Midfield,744,8,2,1,4,6,3,1.52,2.05,a,,14,2026-12-08
+18,Gabriel,Martinelli Silva,Martinelli,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Hilal permanently,14,2026-12-08
+17,Mikel,Merino Zazón,Merino,Arsenal,Midfield,366,3,0,1,2,2,2,1.5,0.68,a,,14,2026-12-08
+3,Illan,Meslier,Meslier,Arsenal,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+11,Cristhian,Mosquera,Mosquera,Arsenal,Defender,168,2,0,0,2,0,0,0.0,0.01,a,,14,2026-12-08
+24,Reiss,Nelson,Nelson,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has departed the club as a free agent.,14,2026-12-08
+22,Ethan,Nwaneri,Nwaneri,Arsenal,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Borussia Dortmund on loan for the rest of the season,14,2026-12-08
+1,David,Raya Martín,Raya,Arsenal,Goalkeeper,1239,14,0,0,7,11,1,0.0,0.01,a,,14,2026-12-08
+13,Declan,Rice,Rice,Arsenal,Midfield,1031,12,0,6,7,9,2,0.61,2.71,a,,14,2026-12-08
+12,Bukayo,Saka,Saka,Arsenal,Midfield,596,7,3,0,4,5,0,3.63,1.2,i,Thigh injury - Expected back 20 Dec,14,2026-12-08
+6,William,Saliba,Saliba,Arsenal,Defender,90,1,0,0,0,1,1,0.26,0.0,a,,14,2026-12-08
+5,Jurriën,Timber,J.Timber,Arsenal,Defender,634,6,1,0,2,9,2,0.67,0.73,a,,14,2026-12-08
+557,Christos,Tzolis,Tzolis,Arsenal,Midfield,601,8,0,2,4,7,2,0.44,1.1,a,,14,2026-12-08
+10,Benjamin,White,White,Arsenal,Defender,592,8,0,3,5,2,0,0.18,1.27,a,,14,2026-12-08
+19,Martín,Zubimendi Ibáñez,Zubimendi,Arsenal,Midfield,100,0,0,0,0,0,0,0.21,0.05,i,Hamstring injury - Expected back 13 Dec,14,2026-12-08
+4,Gabriel,dos Santos Magalhães,Gabriel,Arsenal,Defender,1260,14,2,0,7,11,2,2.07,0.36,a,,14,2026-12-08
+15,Martin,Ødegaard,Ødegaard,Arsenal,Midfield,1121,14,3,1,7,11,1,2.65,3.37,a,,14,2026-12-08
+56,Tammy,Abraham,Abraham,Aston Villa,Attack,71,0,0,0,0,3,0,0.0,0.0,a,,14,2026-12-08
+44,Leon,Bailey,Bailey,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Olympiakos permanently,14,2026-12-08
+46,Ross,Barkley,Barkley,Aston Villa,Midfield,425,4,0,0,1,10,0,0.66,0.23,a,,14,2026-12-08
+29,Marco,Bizot,M.Bizot,Aston Villa,Goalkeeper,90,1,0,0,0,4,0,0.0,0.0,a,,14,2026-12-08
+35,Lamare,Bogarde,Bogarde,Aston Villa,Midfield,16,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+41,Emiliano,Buendía Stati,Buendía,Aston Villa,Midfield,777,9,1,3,2,12,3,2.15,1.17,a,,14,2026-12-08
+50,Bradley,Burrowes,Burrowes,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+32,Matty,Cash,Cash,Aston Villa,Defender,813,9,0,1,2,15,6,0.21,0.74,a,,14,2026-12-08
+672,Modou Kéba,Cissé,Cissé,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+30,Lucas,Digne,Digne,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Paris Saint-Germain permanently,14,2026-12-08
+38,Andrés,García,A.García,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Getafe on loan for the rest of the season,14,2026-12-08
+160,Alejandro,Garnacho Ferreyra,Garnacho,Aston Villa,Midfield,34,0,0,0,0,0,0,0.09,0.05,a,,14,2026-12-08
+54,Joao,Gomes,Gomes,Aston Villa,Midfield,611,8,2,1,1,17,3,0.54,0.4,a,,14,2026-12-08
+618,Leon,Goretzka,Goretzka,Aston Villa,Midfield,298,3,1,0,1,3,1,0.84,0.26,a,,14,2026-12-08
+630,Taylor,Harwood-Bellis,Harwood-Bellis,Aston Villa,Defender,382,4,0,0,1,9,0,0.19,0.21,a,,14,2026-12-08
+51,George,Hemmings,George Hemmings,Aston Villa,Midfield,316,4,0,0,1,9,0,0.07,0.18,a,,14,2026-12-08
+49,Samuel,Iling-Junior,Iling Jr,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Bolton Wanderers on loan for the rest of the season,14,2026-12-08
+166,Nicolas,Jackson,N.Jackson,Aston Villa,Attack,1008,13,6,1,3,14,2,4.22,1.19,a,,14,2026-12-08
+47,Boubacar,Kamara,Kamara,Aston Villa,Midfield,1106,13,0,1,4,18,1,0.45,0.44,a,,14,2026-12-08
+37,Victor,Lindelöf,Lindelöf,Aston Villa,Defender,1170,13,0,0,2,23,0,0.6,0.24,a,,14,2026-12-08
+607,Luka,Lynch,Lynch,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Oxford United on loan until January,14,2026-12-08
+36,Ian,Maatsen,Maatsen,Aston Villa,Defender,965,11,0,0,2,19,3,0.54,0.8,a,,14,2026-12-08
+582,Brian,Madjo,Madjo,Aston Villa,Attack,82,0,2,0,0,2,1,1.16,0.0,a,,14,2026-12-08
+53,Johan,Manzambi,Manzambi,Aston Villa,Midfield,739,10,2,4,2,13,1,2.4,1.34,a,,14,2026-12-08
+631,Ibrahim,Mbaye,Mbaye,Aston Villa,Midfield,246,0,1,2,0,6,0,0.51,0.77,a,,14,2026-12-08
+45,John,McGinn,McGinn,Aston Villa,Midfield,1064,12,2,4,2,19,3,3.46,1.61,a,,14,2026-12-08
+33,Tyrone,Mings,Mings,Aston Villa,Defender,441,4,0,0,2,6,1,0.2,0.03,d,Hamstring injury - 75% chance of playing,14,2026-12-08
+39,Kosta,Nedeljkovic,Nedeljkovic,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Rangers on loan for the rest of the season,14,2026-12-08
+48,Amadou,Onana,Onana,Aston Villa,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+606,Triston,Rowe,Rowe,Aston Villa,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+596,Matteo,Ruggeri,Ruggeri,Aston Villa,Defender,158,2,0,0,0,3,0,0.03,0.02,i,Hamstring injury - Expected back 13 Dec,14,2026-12-08
+597,Zion,Suzuki,Suzuki,Aston Villa,Goalkeeper,1170,13,0,0,3,19,1,0.0,0.01,a,,14,2026-12-08
+34,Pau,Torres,Pau,Aston Villa,Defender,830,10,0,1,1,17,1,1.21,0.58,a,,14,2026-12-08
+611,Aaron,Wan-Bissaka,Wan-Bissaka,Aston Villa,Defender,363,4,0,0,2,3,0,0.0,0.14,a,,14,2026-12-08
+55,Ollie,Watkins,Watkins,Aston Villa,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Hilal permanently,14,2026-12-08
+667,James,Wright,Wright,Aston Villa,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+52,Alysson Edward Franco,da Rocha dos Santos,Alysson,Aston Villa,Midfield,576,7,4,2,1,9,3,1.2,0.21,a,,14,2026-12-08
+73,Tyler,Adams,Adams,Bournemouth,Midfield,1037,12,0,0,5,15,4,0.18,0.21,a,,14,2026-12-08
+77,Amine,Adli,Adli,Bournemouth,Midfield,102,1,1,0,1,0,0,0.74,0.46,a,,14,2026-12-08
+65,Julián,Araujo Zúñiga,J.Araujo,Bournemouth,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Thigh injury - Unknown return date,14,2026-12-08
+74,David,Brooks,Brooks,Bournemouth,Midfield,144,1,0,0,0,4,1,0.17,0.27,a,,14,2026-12-08
+75,Ryan,Christie,Christie,Bournemouth,Midfield,588,7,0,1,4,9,3,1.07,0.98,a,,14,2026-12-08
+71,Lewis,Cook,Cook,Bournemouth,Midfield,425,4,0,1,4,3,2,0.08,0.38,a,,14,2026-12-08
+59,Will,Dennis,Dennis,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined MK Dons permanently,14,2026-12-08
+615,Michele,Di Gregorio,Di Gregorio,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+62,Bafodé,Diakité,Diakité,Bournemouth,Defender,33,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+58,Fraser,Forster,Forster,Bournemouth,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+72,Ben,Gannon-Doak,Gannon-Doak,Bournemouth,Midfield,97,0,0,0,0,4,0,0.12,0.3,a,,14,2026-12-08
+60,James,Hill,Hill,Bournemouth,Defender,1260,14,0,1,5,17,1,0.44,1.07,a,,14,2026-12-08
+608,Daniel,Jebbison,Jebbison,Bournemouth,Attack,31,0,0,0,0,2,0,0.1,0.0,a,,14,2026-12-08
+70,Justin,Kluivert,Kluivert,Bournemouth,Midfield,706,9,3,2,6,5,1,2.85,0.61,a,,14,2026-12-08
+78,Junior,Kroupi,Kroupi.Jr,Bournemouth,Midfield,215,2,0,1,1,3,1,1.53,0.38,a,,14,2026-12-08
+63,Veljko,Milosavljevic,Milosavljević,Bournemouth,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+566,António João,Pereira de Albuquerque Tavares da Silva,Silva,Bournemouth,Defender,1260,14,0,0,5,17,4,1.86,0.69,a,,14,2026-12-08
+57,Đorđe,Petrović,Petrović,Bournemouth,Goalkeeper,1260,14,0,0,5,17,0,0.0,0.0,a,,14,2026-12-08
+81,Álvaro,Rodríguez,Rodríguez,Bournemouth,Attack,74,0,0,0,0,1,0,0.64,0.05,a,,14,2026-12-08
+69,Alex,Scott,Scott,Bournemouth,Midfield,626,7,1,3,2,8,3,0.93,1.38,a,,14,2026-12-08
+67,Rayan Vitor,Simplício Rocha,Rayan,Bournemouth,Midfield,1179,14,1,0,5,15,0,3.44,1.22,a,,14,2026-12-08
+64,Adam,Smith,Smith,Bournemouth,Defender,1169,14,0,0,5,17,4,0.63,0.51,a,,14,2026-12-08
+66,Julio,Soler Barreto,Soler,Bournemouth,Defender,6,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+573,Juanlu,Sánchez,Sanchez,Bournemouth,Defender,18,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-08
+68,Marcus,Tavernier,Tavernier,Bournemouth,Midfield,1123,13,6,1,4,17,4,4.82,2.81,a,,14,2026-12-08
+61,Adrien,Truffert,Truffert,Bournemouth,Defender,1253,14,0,1,5,17,4,0.19,1.29,a,,14,2026-12-08
+76,Alex,Tóth,Tóth.A,Bournemouth,Midfield,17,0,0,0,0,2,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-08
+79,Francisco Evanilson,de Lima Barbosa,Evanilson,Bournemouth,Attack,1179,14,6,5,7,14,1,5.95,1.37,a,,14,2026-12-08
+80,Enes,Ünal,Enes Ünal,Bournemouth,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Getafe permanently,14,2026-12-08
+87,Kristoffer,Ajer,Ajer,Brentford,Defender,1260,14,2,0,5,13,3,1.25,0.4,a,,14,2026-12-08
+105,Jaidon,Anthony,Anthony,Brentford,Midfield,783,9,1,4,4,9,1,2.29,1.22,a,,14,2026-12-08
+661,Ellery,Balcombe,Balcombe,Brentford,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+84,Nathan,Collins,Collins,Brentford,Defender,241,3,0,0,1,1,1,0.51,0.05,i,Knee injury - Expected back 12 Dec,14,2026-12-08
+96,Mikkel,Damsgaard,Damsgaard,Brentford,Midfield,685,7,0,1,4,3,0,0.49,2.07,a,,14,2026-12-08
+103,Josh,Dasilva,Dasilva,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+620,El Hadji Malick,Diouf,Diouf,Brentford,Defender,238,1,0,0,0,2,0,0.11,0.25,a,,14,2026-12-08
+660,Benjamin,Fredrick,Fredrick,Brentford,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+100,Fábio,Freitas Gouveia Carvalho,Carvalho,Brentford,Midfield,22,0,2,1,0,0,2,1.18,0.21,a,,14,2026-12-08
+107,Kaye,Furo,Furo,Brentford,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Unspecified injury - Unknown return date,14,2026-12-08
+89,Rico,Henry,Henry,Brentford,Defender,2,0,0,0,0,0,0,0.0,0.0,i,Hip injury - Unknown return date,14,2026-12-08
+90,Aaron,Hickey,Hickey,Brentford,Defender,350,3,0,0,0,7,1,0.08,0.08,i,Hamstring injury - Expected back 12 Dec,14,2026-12-08
+98,Vitaly,Janelt,Janelt,Brentford,Midfield,1150,13,3,0,5,12,4,0.61,0.9,a,,14,2026-12-08
+97,Mathias,Jensen,Jensen,Brentford,Midfield,373,4,0,2,2,2,0,0.18,0.93,a,,14,2026-12-08
+92,Kim,Ji-soo,Ji-soo,Brentford,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+88,Michael,Kayode,Kayode,Brentford,Defender,1101,13,1,1,5,10,2,1.0,1.28,a,,14,2026-12-08
+82,Caoimhín,Kelleher,Kelleher,Brentford,Goalkeeper,1260,14,0,0,5,13,0,0.0,0.05,a,,14,2026-12-08
+86,Keane,Lewis-Potter,Lewis-Potter,Brentford,Midfield,1080,14,4,1,5,12,0,2.63,1.68,a,,14,2026-12-08
+99,Antoni,Milambo,Milambo,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Lack of match fitness - Expected back 12 Dec,14,2026-12-08
+106,Igor Thiago,Nascimento Rodrigues,Thiago,Brentford,Attack,914,11,3,3,3,12,4,5.39,1.27,a,,14,2026-12-08
+657,Gustavo,Nunes Fernandes Gomes,Nunes,Brentford,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+95,Dango,Ouattara,O.Dango,Brentford,Midfield,771,10,2,4,4,7,0,2.15,1.35,a,,14,2026-12-08
+565,Mamadou,Sangaré,M.Sangaré,Brentford,Midfield,841,10,0,2,3,11,2,0.63,0.87,a,,14,2026-12-08
+94,Kevin,Schade,Schade,Brentford,Midfield,951,10,4,2,3,11,2,3.72,0.78,a,,14,2026-12-08
+93,Jannik,Schuster,Schuster,Brentford,Defender,298,3,0,1,1,4,0,0.1,0.54,a,,14,2026-12-08
+83,Hákon Rafn,Valdimarsson,Valdimarsson,Brentford,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+108,Callum,Wilson,Wilson,Brentford,Attack,199,2,2,0,1,0,1,0.81,0.29,i,Ankle injury - Expected back 12 Dec,14,2026-12-08
+102,Yehor,Yarmoliuk,Yarmoliuk,Brentford,Midfield,500,5,1,1,2,7,2,0.19,0.87,a,,14,2026-12-08
+85,Sepp,van den Berg,Van den Berg,Brentford,Defender,678,8,0,0,3,7,0,0.22,0.23,a,,14,2026-12-08
+639,José María,Andrés Baixauli,Andrés,Brighton,Midfield,810,10,1,1,6,4,5,0.63,0.49,s,Suspended until 20 Dec,14,2026-12-08
+129,Yasin,Ayari,Ayari,Brighton,Midfield,997,12,3,1,9,4,1,2.87,0.75,a,,14,2026-12-08
+652,Femi,Azeez,Azeez,Brighton,Midfield,11,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+114,Olivier,Boscagli,Boscagli,Brighton,Defender,893,12,0,1,8,8,5,0.14,1.35,a,,14,2026-12-08
+128,Facundo,Buonanotte,Buonanotte,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Elche on loan for the rest of the season,14,2026-12-08
+117,Diego,Coppola,Coppola,Brighton,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+624,Amario,Cozier-Duberry,Cozier-Duberry,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Middlesbrough on loan for the rest of the season,14,2026-12-08
+594,Promise,David,David,Brighton,Attack,23,0,0,0,0,0,1,0.42,0.0,a,,14,2026-12-08
+115,Maxim,De Cuyper,De Cuyper,Brighton,Defender,1138,14,2,4,9,10,4,3.26,2.74,a,,14,2026-12-08
+116,Lewis,Dunk,Dunk,Brighton,Defender,839,9,1,0,5,9,2,0.05,0.21,i,Unspecified injury - Unknown return date,14,2026-12-08
+139,Evan,Ferguson,Ferguson,Brighton,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-08
+124,Pascal,Groß,Groß,Brighton,Midfield,1240,14,4,6,9,10,4,3.7,3.57,a,,14,2026-12-08
+127,Diego,Gómez Amarilla,Gomez,Brighton,Midfield,1175,14,2,3,10,8,0,2.78,1.62,a,,14,2026-12-08
+614,Jaouen,Hadjam,Hadjam,Brighton,Defender,79,0,1,0,0,0,1,0.15,0.05,a,,14,2026-12-08
+123,Jack,Hinshelwood,Hinshelwood,Brighton,Midfield,270,2,3,0,2,2,0,2.65,0.09,a,,14,2026-12-08
+132,Harry,Howell,Howell,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City on loan for the rest of the season,14,2026-12-08
+658,Younes,Ibrahim,Ibrahim,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+113,Ferdi,Kadıoğlu,F.Kadıoğlu,Brighton,Defender,750,10,0,0,6,8,1,0.23,0.37,a,,14,2026-12-08
+121,Mitoma,Kaoru,Mitoma,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-08
+138,Charalampos,Kostoulas,Kostoulas,Brighton,Attack,843,10,3,4,6,9,2,3.34,0.26,a,,14,2026-12-08
+119,João Pedro,Loureiro da Costa,Costinha,Brighton,Defender,622,5,0,0,4,4,2,0.65,0.71,a,,14,2026-12-08
+122,Yankuba,Minteh,Minteh,Brighton,Midfield,76,0,0,0,0,2,0,0.14,0.03,a,,14,2026-12-08
+126,Matt,O'Riley,O'Riley,Brighton,Midfield,10,0,0,0,0,0,0,0.28,0.01,i,Ankle injury - Unknown return date,14,2026-12-08
+134,Nehemiah,Oriola,Oriola,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+600,Ibrahim,Osman,Osman,Brighton,Midfield,53,0,0,0,0,2,0,0.05,0.12,a,,14,2026-12-08
+125,Georginio,Rutter,Georginio,Brighton,Attack,415,4,0,2,3,1,0,1.18,1.04,a,,14,2026-12-08
+111,Jason,Steele,Steele,Brighton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+328,Pascal,Struijk,Struijk,Brighton,Defender,380,4,0,0,3,0,2,0.64,0.13,a,,14,2026-12-08
+120,Michael,Svoboda,Svoboda,Brighton,Defender,95,1,0,0,0,1,0,0.01,0.03,a,,14,2026-12-08
+137,Stefanos,Tzimas,Tzimas,Brighton,Attack,0,0,0,0,0,0,0,0.0,0.0,d,Lack of match fitness - 25% chance of playing,14,2026-12-08
+109,Bart,Verbruggen,Verbruggen,Brighton,Goalkeeper,1260,14,0,0,9,10,0,0.0,0.23,a,,14,2026-12-08
+504,Luka,Vušković,Vuskovic,Brighton,Defender,1200,14,1,2,9,10,2,1.58,0.42,a,,14,2026-12-08
+133,Tom,Watson,Watson,Brighton,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City on loan for the rest of the season,14,2026-12-08
+130,Mats,Wieffer,Wieffer,Brighton,Defender,259,2,0,0,1,4,1,0.23,0.22,a,,14,2026-12-08
+605,Malick,Yalcouyé,Yalcouyé,Brighton,Midfield,322,3,2,0,1,4,0,1.46,0.62,i,Unspecified injury - Unknown return date,14,2026-12-08
+135,Zadok,Yohanna,Yohanna,Brighton,Midfield,12,0,0,0,0,0,0,0.0,0.03,i,Unspecified injury - Unknown return date,14,2026-12-08
+118,Igor Julio,dos Santos de Paulo,Igor,Brighton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burnley permanently,14,2026-12-08
+151,Josh,Acheampong,Acheampong,Chelsea,Defender,855,9,0,1,3,16,1,0.23,0.1,a,,14,2026-12-08
+157,Estêvão,Almeida de Oliveira Gonçalves,Estêvão,Chelsea,Midfield,276,2,2,0,1,6,0,0.64,0.87,a,,14,2026-12-08
+561,Aaron,Anselmino,Anselmino,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Thigh injury - Unknown return date,14,2026-12-08
+146,Benoît,Badiashile Mukinayi,B.Badiashile,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Napoli on loan for the rest of the season,14,2026-12-08
+568,Valentín,Barco,Barco,Chelsea,Midfield,131,1,0,1,0,3,1,0.58,0.23,a,,14,2026-12-08
+158,Jamie,Bynoe-Gittens,Gittens,Chelsea,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+159,Moisés,Caicedo Corozo,Caicedo,Chelsea,Midfield,731,9,1,1,3,8,2,0.19,0.64,a,,14,2026-12-08
+143,Trevoh,Chalobah,Chalobah,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Como permanently,14,2026-12-08
+583,Pep,Chavarría,Chavarria,Chelsea,Defender,727,7,0,1,1,13,0,0.1,0.62,a,,14,2026-12-08
+170,Emmanuel,Emegha,Emegha,Chelsea,Attack,230,2,4,0,0,6,1,3.14,0.0,a,,14,2026-12-08
+145,Wesley,Fofana,Fofana,Chelsea,Defender,637,8,0,1,1,14,3,0.19,0.13,a,,14,2026-12-08
+168,Marc,Guiu Paz,Marc Guiu,Chelsea,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RB Leipzig permanently,14,2026-12-08
+144,Malo,Gusto,Gusto,Chelsea,Defender,400,4,0,0,0,9,0,0.2,0.46,a,,14,2026-12-08
+148,Jorrel,Hato,Hato,Chelsea,Defender,412,6,0,3,2,9,0,0.01,0.23,i,Back injury - Unknown return date,14,2026-12-08
+101,Jordan,Henderson,Henderson,Chelsea,Midfield,659,7,2,1,1,15,1,0.48,0.65,a,,14,2026-12-08
+142,Reece,James,James,Chelsea,Defender,292,3,0,0,0,7,1,0.33,0.26,i,Knee injury - Unknown return date,14,2026-12-08
+165,João Pedro,Junqueira de Jesus,João Pedro,Chelsea,Attack,521,6,5,3,1,10,1,3.05,0.31,i,Thigh injury - Unknown return date,14,2026-12-08
+141,Filip,Jörgensen,Jörgensen,Chelsea,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RC Strasbourg on loan for the rest of the season,14,2026-12-08
+200,Maxence,Lacroix,Lacroix,Chelsea,Defender,634,7,0,1,1,13,1,0.4,0.22,i,Hamstring injury - Unknown return date,14,2026-12-08
+161,Roméo,Lavia,Lavia,Chelsea,Midfield,802,10,1,1,2,17,2,0.96,0.24,a,,14,2026-12-08
+156,Pedro,Lomba Neto,Neto,Chelsea,Midfield,1026,12,3,4,3,17,4,2.0,2.11,a,,14,2026-12-08
+163,Dário,Luís Essugo,D.Essugo,Chelsea,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined RC Strasbourg on loan for the rest of the season,14,2026-12-08
+140,Robert,Lynch Sánchez,Sánchez,Chelsea,Goalkeeper,90,1,0,0,0,2,0,0.0,0.01,u,Has joined Como on loan for the rest of the season,14,2026-12-08
+28,Emiliano,Martínez Romero,Martinez,Chelsea,Goalkeeper,884,10,0,0,2,19,1,0.0,0.04,a,,14,2026-12-08
+169,Shumaira,Mheuka,Mheuka,Chelsea,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+662,Mahdi,Nicoll-Jazuli,Nicoll-Jazuli,Chelsea,Midfield,3,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-08
+152,Marco,Palestra,Palestra,Chelsea,Defender,255,3,0,0,2,3,0,0.12,0.16,a,,14,2026-12-08
+154,Cole,Palmer,Palmer,Chelsea,Midfield,1230,14,3,5,3,24,3,3.23,1.8,a,,14,2026-12-08
+560,Mike,Penders,Penders,Chelsea,Goalkeeper,285,3,0,0,1,3,1,0.0,0.0,a,,14,2026-12-08
+164,Geovany,Quenda,Quenda,Chelsea,Midfield,133,1,0,0,1,3,0,0.13,0.03,a,,14,2026-12-08
+40,Morgan,Rogers,Rogers,Chelsea,Midfield,1240,14,5,2,3,24,3,3.79,2.15,a,,14,2026-12-08
+149,Levi,Samuels Colwill,Colwill,Chelsea,Defender,1050,12,1,0,3,19,3,0.55,0.36,a,,14,2026-12-08
+150,Mamadou,Sarr,M.Sarr,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Real Sociedad on loan for the rest of the season,14,2026-12-08
+669,Teddy,Sharman-Lowe,Sharman-Lowe,Chelsea,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+670,Olutayo,Subuloye,Subuloye,Chelsea,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+136,Danny,Welbeck,Welbeck,Chelsea,Attack,271,3,0,0,1,3,0,0.38,0.2,a,,14,2026-12-08
+182,Aurèle,Amenda,Amenda,Coventry,Defender,360,4,0,0,0,10,1,0.02,0.39,i,Calf injury - Unknown return date,14,2026-12-08
+192,Kai,Andrews,Andrews,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Oxford United on loan for the rest of the season,14,2026-12-08
+492,Taiwo,Awoniyi,Awoniyi,Coventry,Attack,487,6,2,0,0,15,0,2.9,0.05,i,Ankle injury - Unknown return date,14,2026-12-08
+197,Norman,Bassette,Bassette,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined KVC Westerlo on loan for the rest of the season,14,2026-12-08
+623,Dan,Bentley,Bentley,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+178,Jake,Bidwell,Bidwell,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+191,Raphael,Borges Rodrigues,Borges Rodrigues,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burton Albion on loan for the rest of the season,14,2026-12-08
+181,Miguel,Brau,Brau,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Academico de Viseu on loan for the rest of the season,14,2026-12-08
+599,Sidiki,Cherif,Cherif,Coventry,Attack,372,4,1,1,1,8,0,0.57,0.02,a,,14,2026-12-08
+176,Jay,Dasilva,Dasilva,Coventry,Defender,1029,11,1,1,1,22,2,0.53,0.78,a,,14,2026-12-08
+171,Oliver,Dovin,Dovin,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,not included in squad.,14,2026-12-08
+187,Josh,Eccles,Eccles,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-08
+655,Yann,Gboho,Gboho,Coventry,Midfield,360,5,1,0,1,9,0,0.54,0.25,a,,14,2026-12-08
+184,Matt,Grimes,Grimes,Coventry,Midfield,958,11,0,0,2,20,1,0.17,0.46,a,,14,2026-12-08
+584,Gustavo,Hamer,Hamer,Coventry,Midfield,180,1,0,0,0,5,1,0.1,0.46,a,,14,2026-12-08
+177,Kaine,Kesler-Hayden,Kesler-Hayden,Coventry,Defender,3,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-08
+174,Liam,Kitching,Kitching,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield United on loan for the rest of the season,14,2026-12-08
+179,Joel,Latibeaudiere,Latibeaudiere,Coventry,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+196,Jahnoah,Markelo,Markelo,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Shabab Al-Ahli Dubai permanently,14,2026-12-08
+186,Ephron,Mason-Clark,Mason-Clark,Coventry,Midfield,367,5,0,0,1,5,0,0.55,0.44,a,,14,2026-12-08
+656,Stephen,Mfuni,Mfuni,Coventry,Defender,667,7,1,0,2,13,0,0.61,0.42,a,,14,2026-12-08
+104,Frank,Onyeka,Onyeka,Coventry,Midfield,473,5,0,0,1,11,0,0.14,0.24,a,,14,2026-12-08
+91,Ethan,Pinnock,Pinnock,Coventry,Defender,1092,12,0,0,2,24,2,0.35,0.24,a,,14,2026-12-08
+183,Jack,Rudoni,Rudoni,Coventry,Midfield,1062,13,4,3,3,19,1,3.34,2.18,a,,14,2026-12-08
+110,Carl,Rushworth,Rushworth,Coventry,Goalkeeper,1260,14,0,1,2,27,0,0.0,0.03,a,,14,2026-12-08
+185,Tatsuhiro,Sakamoto,Sakamoto,Coventry,Midfield,731,8,2,0,1,16,1,0.81,0.64,a,,14,2026-12-08
+189,George,Shepherd,Shepherd,Coventry,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+195,Ellis,Simms,Simms,Coventry,Attack,143,1,1,0,0,4,0,0.4,0.01,a,,14,2026-12-08
+190,Loum,Tchaouna,Tchaouna,Coventry,Midfield,215,2,0,0,0,3,0,0.39,0.18,a,,14,2026-12-08
+173,Bobby,Thomas,Thomas,Coventry,Defender,1036,12,0,0,3,21,0,0.63,0.81,a,,14,2026-12-08
+194,Brandon,Thomas-Asante,Thomas-Asante,Coventry,Attack,709,7,2,3,3,14,0,2.91,0.13,a,,14,2026-12-08
+188,Victor,Torp,Torp,Coventry,Midfield,476,5,0,1,1,11,1,0.4,0.66,a,,14,2026-12-08
+172,Ben,Wilson,Wilson,Coventry,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+180,Luke,Woolfenden,Woolfenden,Coventry,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+193,Haji,Wright,Wright,Coventry,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Lack of match fitness - Unknown return date,14,2026-12-08
+575,Caleb,Yirenkyi,Yirenkyi,Coventry,Midfield,647,8,0,0,3,12,3,0.15,0.2,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+175,Milan,van Ewijk,van Ewijk,Coventry,Defender,1142,13,0,1,1,27,2,0.03,0.62,a,,14,2026-12-08
+633,Honest,Ahanor,Ahanor,Crystal Palace,Defender,160,2,0,0,0,7,0,0.0,0.01,a,,14,2026-12-08
+199,Walter,Benítez,Benitez,Crystal Palace,Goalkeeper,450,5,0,0,1,11,0,0.0,0.0,a,,14,2026-12-08
+203,Jaydee,Canvot,Canvot,Crystal Palace,Defender,917,10,0,0,1,24,2,0.05,0.17,a,,14,2026-12-08
+220,Rio,Cardines,Cardines,Crystal Palace,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Bristol City on loan for the rest of the season,14,2026-12-08
+643,Ben,Chilwell,Chilwell,Crystal Palace,Defender,145,1,1,0,1,3,2,0.27,0.04,a,,14,2026-12-08
+215,Justin,Devenny,Devenny,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City permanently,14,2026-12-08
+153,Axel,Disasi,Disasi,Crystal Palace,Defender,679,8,0,1,0,22,0,0.6,0.15,a,,14,2026-12-08
+218,Cheick,Doucouré,Doucouré,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+221,Joél,Drakes-Thomas,Drakes-Thomas,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+216,Romain,Esse,Esse,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Millwall on loan for the rest of the season,14,2026-12-08
+217,Matheus,França de Oliveira,M.França,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Alverca on loan for the rest of the season,14,2026-12-08
+595,Zavier,Gozo,Gozo,Crystal Palace,Midfield,36,0,0,0,0,2,0,0.44,0.03,a,,14,2026-12-08
+42,Evann,Guessand,Guessand,Crystal Palace,Midfield,146,1,0,0,0,5,0,0.14,0.27,a,,14,2026-12-08
+198,Dean,Henderson,Henderson,Crystal Palace,Goalkeeper,810,9,0,0,0,24,0,0.0,0.0,a,,14,2026-12-08
+212,Will,Hughes,Hughes,Crystal Palace,Midfield,44,0,0,0,0,4,0,0.0,0.04,a,,14,2026-12-08
+214,Daichi,Kamada,Kamada,Crystal Palace,Midfield,1218,14,1,3,1,32,2,1.39,0.92,a,,14,2026-12-08
+588,Anan,Khalaili,Khalaili,Crystal Palace,Defender,876,9,1,0,1,26,4,1.28,1.04,a,,14,2026-12-08
+213,Jefferson,Lerma Solís,Lerma,Crystal Palace,Midfield,405,4,1,0,0,11,3,1.02,0.06,a,,14,2026-12-08
+223,Jean-Philippe,Mateta,Mateta,Crystal Palace,Attack,309,5,3,0,2,7,0,3.19,0.05,a,,14,2026-12-08
+555,Remi,Matthews,Matthews,Crystal Palace,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+241,Dwight,McNeil,McNeil,Crystal Palace,Midfield,536,6,0,0,1,18,0,0.71,0.56,a,,14,2026-12-08
+207,Oscar,Mingueza,Mingueza,Crystal Palace,Defender,321,4,0,0,0,9,1,0.0,0.13,a,,14,2026-12-08
+204,Tyrick,Mitchell,Mitchell,Crystal Palace,Defender,1098,13,2,0,1,29,0,0.79,1.08,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+224,Eddie,Nketiah,Nketiah,Crystal Palace,Attack,316,3,1,1,0,12,0,2.15,0.63,a,,14,2026-12-08
+647,Darío,Osorio,Osorio,Crystal Palace,Midfield,158,1,0,3,1,2,1,0.33,0.34,a,,14,2026-12-08
+211,Yéremy,Pino Santos,Yeremy,Crystal Palace,Midfield,906,12,3,4,3,18,6,2.22,1.93,a,,14,2026-12-08
+219,Jesurun,Rak-Sakyi,J.Rak-Sakyi,Crystal Palace,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has joined  Kasimpasa on loan for the rest of the seaon.,14,2026-12-08
+206,Chadi,Riad Dnanou,Chadi Riad,Crystal Palace,Defender,72,1,0,0,0,2,0,0.0,0.01,i,Knee injury - Unknown return date,14,2026-12-08
+202,Chris,Richards,Richards,Crystal Palace,Defender,1260,14,0,0,1,35,2,0.26,0.13,a,,14,2026-12-08
+208,Ismaïla,Sarr,Sarr,Crystal Palace,Midfield,15,0,0,0,0,0,0,0.0,0.01,i,Groin injury - Expected back 13 Dec,14,2026-12-08
+205,Borna,Sosa,Sosa,Crystal Palace,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Cologne on loan for the rest of the season,14,2026-12-08
+222,Jørgen,Strand Larsen,Strand Larsen,Crystal Palace,Attack,712,8,3,2,1,22,1,2.6,0.57,a,,14,2026-12-08
+644,Quinten,Timber,Timber,Crystal Palace,Midfield,598,7,0,2,1,20,0,0.49,0.4,a,,14,2026-12-08
+577,Takehiro,Tomiyasu,Tomiyasu,Crystal Palace,Defender,189,2,0,0,0,5,0,0.0,0.03,d,Calf injury - 50% chance of playing,14,2026-12-08
+225,Christantus,Uche,Uche,Crystal Palace,Attack,0,0,0,0,0,0,0,0.0,0.0,u,has returned to Getafe CF,14,2026-12-08
+210,Adam,Wharton,Wharton,Crystal Palace,Midfield,1240,14,1,1,1,33,3,0.58,1.53,a,,14,2026-12-08
+243,Carlos,Alcaraz Durán,Alcaraz,Everton,Midfield,23,0,0,0,0,0,1,0.2,0.02,a,,14,2026-12-08
+244,Harrison,Armstrong,Armstrong,Everton,Midfield,993,11,0,1,4,14,3,0.99,0.79,a,,14,2026-12-08
+235,Adam,Aznou,Aznou,Everton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Malaga on loan for the rest of the season,14,2026-12-08
+249,Thierno,Barry,Barry,Everton,Attack,1180,14,7,2,4,18,0,9.24,0.51,a,,14,2026-12-08
+230,Jarrad,Branthwaite,Branthwaite,Everton,Defender,1159,13,0,1,4,17,1,1.18,0.25,a,,14,2026-12-08
+236,Kiernan,Dewsbury-Hall,Dewsbury-Hall,Everton,Midfield,1231,14,4,2,4,18,2,3.15,1.67,a,,14,2026-12-08
+245,Tyler,Dibling,Dibling,Everton,Midfield,276,3,0,1,0,4,1,0.33,0.61,a,,14,2026-12-08
+239,James,Garner,Garner,Everton,Midfield,1132,13,0,0,3,17,4,0.77,1.57,a,,14,2026-12-08
+242,Tyrique,George,George,Everton,Midfield,705,8,1,1,3,10,1,0.57,1.19,a,,14,2026-12-08
+248,Norberto Bercique,Gomes Betuncal,Beto,Everton,Attack,31,0,0,0,0,0,0,0.09,0.0,u,Has joined Fiorentina permanently,14,2026-12-08
+654,Braiden,Graham,Graham,Everton,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+238,Jack,Grealish,Grealish,Everton,Midfield,617,6,0,0,1,11,2,0.28,1.84,a,,14,2026-12-08
+247,Hayden,Hackney,Hackney,Everton,Midfield,427,4,0,1,1,6,0,0.17,0.49,a,,14,2026-12-08
+209,Brennan,Johnson,Johnson,Everton,Midfield,436,5,0,0,2,6,3,1.16,0.39,a,,14,2026-12-08
+231,Michael,Keane,Keane,Everton,Defender,323,3,0,0,0,7,0,0.18,0.02,a,,14,2026-12-08
+228,Tom,King,King,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+649,Ainsley,Maitland-Niles,Maitland-Niles,Everton,Defender,374,5,1,1,2,5,0,0.06,0.75,a,,14,2026-12-08
+233,Vitalii,Mykolenko,Mykolenko,Everton,Defender,1153,13,0,1,4,17,4,0.23,0.81,a,,14,2026-12-08
+21,Christian,Nørgaard,Nørgaard,Everton,Midfield,10,0,0,0,0,2,1,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-08
+232,Jake,O'Brien,O'Brien,Everton,Defender,486,5,1,0,1,9,0,0.51,0.09,a,,14,2026-12-08
+234,Nathan,Patterson,Patterson,Everton,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Torino permanently,14,2026-12-08
+226,Jordan,Pickford,Pickford,Everton,Goalkeeper,1260,14,0,0,4,19,0,0.0,0.04,a,,14,2026-12-08
+676,George,Pickford,G. Pickford,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+246,Merlin,Röhl,Röhl,Everton,Midfield,836,10,0,0,2,14,1,0.1,0.41,a,,14,2026-12-08
+229,James,Tarkowski,Tarkowski,Everton,Defender,939,11,1,1,4,14,2,0.18,0.11,a,,14,2026-12-08
+227,Mark,Travers,Travers,Everton,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+650,David,Affengruber,Affengruber,Fulham,Defender,990,11,0,0,3,11,2,0.64,0.24,a,,14,2026-12-08
+253,Joachim,Andersen,Andersen,Fulham,Defender,190,2,0,0,0,5,1,0.0,0.1,i,Unspecified injury - Unknown return date,14,2026-12-08
+257,Calvin,Bassey,Bassey,Fulham,Defender,1260,14,0,1,3,18,5,0.47,0.17,s,Suspended until 19 Dec,14,2026-12-08
+265,Sander,Berge,Berge,Fulham,Midfield,1096,12,0,1,3,15,1,0.74,0.63,a,,14,2026-12-08
+264,Oscar,Bobb,Bobb,Fulham,Midfield,805,11,1,1,7,8,0,2.13,1.76,i,Groin injury - Expected back 16 Jan,14,2026-12-08
+266,Tom,Cairney,Cairney,Fulham,Midfield,91,0,0,0,0,1,1,0.05,0.18,a,,14,2026-12-08
+258,Timothy,Castagne,Castagne,Fulham,Defender,823,10,0,2,5,9,2,0.81,0.97,a,,14,2026-12-08
+580,Shea,Charles,Charles,Fulham,Midfield,1081,12,0,1,4,13,3,0.76,1.45,a,,14,2026-12-08
+255,Jorge,Cuenca Barreno,J.Cuenca,Fulham,Defender,90,1,0,0,0,3,0,0.0,0.03,a,,14,2026-12-08
+610,Luc,De Fougerolles,De Fougerolles,Fulham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,has joined  Real Salt Lake on loan for the rest of the seaon.,14,2026-12-08
+569,Gonzalo,García,Gonzalo,Fulham,Attack,910,11,1,0,6,9,0,4.05,0.79,a,,14,2026-12-08
+261,Alex,Iwobi,Iwobi,Fulham,Midfield,1058,13,1,1,5,14,1,1.69,3.17,a,,14,2026-12-08
+674,Dino,Kaiser,Kaiser,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+268,Josh,King,King,Fulham,Midfield,1063,13,2,2,6,12,3,2.38,1.39,d,Ankle injury - 75% chance of playing,14,2026-12-08
+272,Jonah,Kusi-Asare,Kusi-Asare,Fulham,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+635,Hugo,Larsson,Larsson,Fulham,Midfield,203,2,1,0,1,5,0,0.73,0.32,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+251,Benjamin,Lecomte,Lecomte,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-08
+250,Bernd,Leno,Leno,Fulham,Goalkeeper,1260,14,0,0,3,18,1,0.0,0.0,a,,14,2026-12-08
+252,Alfie,McNally,McNally,Fulham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined York City on loan for the rest of the season,14,2026-12-08
+636,Manuel Ángel,Morán Ibáñez,Ángel,Fulham,Midfield,19,0,0,0,0,2,1,0.0,0.0,a,,14,2026-12-08
+271,Rodrigo,Muniz Carvalho,Muniz,Fulham,Attack,429,4,4,1,0,10,2,2.46,0.29,a,,14,2026-12-08
+570,César,Palacios,Palacios,Fulham,Midfield,382,4,1,1,0,9,1,1.06,0.15,a,,14,2026-12-08
+270,Harrison,Reed,Reed,Fulham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+254,Antonee,Robinson,Robinson,Fulham,Defender,1019,11,0,1,3,14,1,0.41,0.75,a,,14,2026-12-08
+263,Kevin,Santos Lopes de Macedo,Kevin,Fulham,Midfield,151,0,0,0,0,5,0,0.3,0.43,a,,14,2026-12-08
+269,Ryan,Sessegnon,Sessegnon,Fulham,Defender,402,5,1,0,0,7,1,0.43,0.55,d,Thigh injury - 75% chance of playing,14,2026-12-08
+262,Emile,Smith Rowe,Smith Rowe,Fulham,Midfield,41,0,0,0,0,2,1,0.06,0.02,i,Hip injury - Expected back 12 Dec,14,2026-12-08
+256,Kenny,Tete,Tete,Fulham,Defender,435,4,1,0,0,8,1,0.26,0.34,a,,14,2026-12-08
+626,Macaulay,Zepa,Zepa,Fulham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+279,Semi,Ajayi,Ajayi,Hull,Defender,1211,14,1,0,6,13,2,1.11,0.05,a,,14,2026-12-08
+296,David,Akintola,Akintola,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Omonoia FC permanently,14,2026-12-08
+632,Ilyas,Ansah,Ansah,Hull,Attack,25,0,0,0,0,2,0,0.0,0.0,a,,14,2026-12-08
+286,Mohamed,Belloumi,Belloumi,Hull,Midfield,959,11,4,4,5,9,1,3.04,1.51,a,,14,2026-12-08
+299,Mason,Burstow,Burstow,Hull,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield Wednesday on loan for the rest of the season,14,2026-12-08
+274,Jack,Butland,Butland,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+275,Harvey,Cartwright,Cartwright,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Grimsby Town on loan for the rest of the season,14,2026-12-08
+617,Mohamed-Ali,Cho,Cho,Hull,Midfield,314,3,1,0,1,4,0,1.11,0.92,a,,14,2026-12-08
+280,Lewie,Coyle,Coyle,Hull,Defender,905,12,0,0,4,11,2,0.31,0.1,a,,14,2026-12-08
+289,Matt,Crooks,Crooks,Hull,Midfield,618,8,0,0,3,10,7,0.18,0.19,a,,14,2026-12-08
+298,Enis,Destan,Destan,Hull,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Konyaspor permanently,14,2026-12-08
+288,Kieran,Dowell,Dowell,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+281,Cody,Drameh,Drameh,Hull,Defender,65,0,0,0,0,0,0,0.05,0.0,u,Has joined Genoa permanently,14,2026-12-08
+277,John,Egan,Egan,Hull,Defender,1022,12,0,0,4,12,2,0.35,0.2,a,,14,2026-12-08
+340,Joe,Gelhardt,Gelhardt,Hull,Midfield,128,1,1,0,0,2,0,1.24,0.08,i,Thigh injury - Expected back 14 Dec,14,2026-12-08
+282,Ryan,Giles,Giles,Hull,Defender,867,9,0,1,4,10,1,0.02,0.69,a,,14,2026-12-08
+589,Lucas,Gourna-Douath,Gourna-Douath,Hull,Midfield,432,4,1,1,3,1,4,0.2,0.3,a,,14,2026-12-08
+297,Darko,Gyabi,Gyabi,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,d,Thigh injury - 75% chance of playing,14,2026-12-08
+585,Lucas,Herrington,Herrington,Hull,Defender,443,4,0,0,0,7,1,0.02,0.06,a,,14,2026-12-08
+574,Jens,Hjertø-Dahl,Hjertø-Dahl,Hull,Midfield,56,0,0,0,0,0,0,0.13,0.01,a,,14,2026-12-08
+278,Charlie,Hughes,Hughes,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+240,Tim,Iroegbunam,Iroegbunam,Hull,Midfield,405,4,1,1,0,5,1,0.52,0.16,i,Hamstring injury - Unknown return date,14,2026-12-08
+283,Matty,Jacob,Jacob,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Newport County on loan until January,14,2026-12-08
+293,Abu,Kamara,Kamara,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Portsmouth permanently,14,2026-12-08
+276,Thimothée,Lo-Tutala,Lo-Tutala,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Colchester United on loan for the rest of the season,14,2026-12-08
+291,Eliot,Matazo,Matazo,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+295,Oli,McBurnie,McBurnie,Hull,Attack,1149,13,6,4,5,12,5,4.26,0.41,a,,14,2026-12-08
+284,Cathal,McCarthy,McCarthy,Hull,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+285,Paddy,McNair,McNair,Hull,Defender,27,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+586,Nobel,Mendy,Mendy,Hull,Defender,879,11,1,1,4,9,4,0.7,0.01,a,,14,2026-12-08
+287,Liam,Millar,Millar,Hull,Midfield,50,0,1,0,0,0,1,0.58,0.0,u,Has joined Birmingham on loan for the rest of the season,14,2026-12-08
+563,Hidemasa,Morita,Morita,Hull,Midfield,106,1,0,0,0,0,0,0.0,0.01,i,Groin injury - Unknown return date,14,2026-12-08
+645,Christos,Mouzakitis,Mouzakitis,Hull,Midfield,18,0,0,0,0,2,0,0.0,0.01,a,,14,2026-12-08
+638,Brooke,Norton-Cuffy,Norton-Cuffy,Hull,Defender,348,3,0,0,1,4,3,0.1,0.03,a,,14,2026-12-08
+273,Dillon,Phillips,Phillips,Hull,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+290,Regan,Slater,Slater,Hull,Midfield,1210,14,1,2,6,12,2,0.55,1.11,a,,14,2026-12-08
+576,Elliot,Stroud,Stroud,Hull,Midfield,700,10,0,1,3,8,3,0.18,0.32,d,Calf injury - 25% chance of playing,14,2026-12-08
+556,Matt,Targett,Targett,Hull,Defender,5,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-08
+642,Sorba,Thomas,Thomas,Hull,Midfield,552,6,1,1,2,7,1,0.79,0.89,a,,14,2026-12-08
+572,Konstantinos,Tzolakis,Tzolakis,Hull,Goalkeeper,1260,14,0,0,5,14,1,0.0,0.0,a,,14,2026-12-08
+637,Robinio,Vaz,Vaz,Hull,Attack,50,0,0,0,0,0,0,0.0,0.01,a,,14,2026-12-08
+294,Óscar,Zambrano,Zambrano,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+292,Abdülkadir,Ömür,Ömür,Hull,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+320,Chuba,Akpom,Akpom,Ipswich,Attack,124,0,1,0,0,5,0,1.3,0.0,a,,14,2026-12-08
+322,Ali,Al-Hamadi,Al-Hamadi,Ipswich,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield Wednesday on loan for the rest of the season,14,2026-12-08
+311,Wes,Burns,Burns,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leicester City permanently,14,2026-12-08
+302,David,Button,Button,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+313,Jack,Clarke,Clarke,Ipswich,Midfield,450,3,2,2,0,6,2,1.3,0.59,a,,14,2026-12-08
+316,Emersonn,Correia da Silva,Emersonn,Ipswich,Attack,885,13,3,1,0,19,1,3.47,0.26,a,,14,2026-12-08
+305,Leif,Davis,Davis,Ipswich,Defender,1252,14,3,2,0,28,2,1.83,0.88,a,,14,2026-12-08
+259,Issa,Diop,Diop,Ipswich,Defender,1260,14,0,0,0,28,3,0.12,0.18,a,,14,2026-12-08
+591,Julio,Enciso,Enciso,Ipswich,Midfield,1158,14,2,3,0,27,4,2.68,2.67,a,,14,2026-12-08
+315,Abdul,Fatawu,Fatawu,Ipswich,Midfield,814,10,0,2,0,18,3,0.69,1.63,a,,14,2026-12-08
+640,Zian,Flemming,Flemming,Ipswich,Attack,293,1,2,0,0,5,2,1.92,0.05,a,,14,2026-12-08
+308,Darnell,Furlong,Furlong,Ipswich,Defender,107,1,0,0,0,3,0,0.0,0.0,d,Knee injury - 50% chance of playing,14,2026-12-08
+306,Jacob,Greaves,Greaves,Ipswich,Defender,544,6,0,0,0,15,1,0.02,0.09,a,,14,2026-12-08
+317,George,Hirst,Hirst,Ipswich,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City permanently,14,2026-12-08
+602,Cameron,Humphreys,Humphreys,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Huddersfield Town on loan for the rest of the season,14,2026-12-08
+307,Ben,Johnson,Johnson,Ipswich,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Stoke City on loan for the rest of the season,14,2026-12-08
+303,Cédric,Kipré,Kipré,Ipswich,Defender,2,0,0,0,0,1,0,0.02,0.0,a,,14,2026-12-08
+267,Saša,Lukić,Lukić,Ipswich,Midfield,829,10,0,1,0,17,4,0.02,0.52,a,,14,2026-12-08
+562,Daizen,Maeda,Maeda,Ipswich,Midfield,591,7,1,0,0,17,0,1.24,0.08,a,,14,2026-12-08
+310,Azor,Matusiwa,Matusiwa,Ipswich,Midfield,63,0,0,1,0,2,0,0.0,0.0,a,,14,2026-12-08
+323,Kasey,McAteer,McAteer,Ipswich,Midfield,42,0,0,0,0,0,0,0.05,0.0,a,,14,2026-12-08
+324,Anis,Mehmeti,Mehmeti,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+571,Florentino Ibrain,Morris Luís,Florentino,Ipswich,Midfield,550,6,2,0,0,12,0,0.48,0.25,a,,14,2026-12-08
+309,Marcelino,Núñez,Núñez,Ipswich,Midfield,140,2,0,0,0,4,0,0.03,0.05,a,,14,2026-12-08
+304,Dara,O'Shea,O'Shea,Ipswich,Defender,1260,14,1,0,0,28,0,0.5,0.42,a,,14,2026-12-08
+314,Chiedozie,Ogbene,Ogbene,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lincoln City on loan until January,14,2026-12-08
+592,Abdoul,Ouattara,Ouattara,Ipswich,Defender,897,10,1,3,0,17,2,0.29,0.53,a,,14,2026-12-08
+619,Exequiel,Palacios,Palacios,Ipswich,Midfield,868,10,0,0,0,20,1,0.02,0.44,i,Hamstring injury - Unknown return date,14,2026-12-08
+301,Alex,Palmer,Palmer,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+318,Jaden,Philogene,Philogene,Ipswich,Midfield,368,5,0,0,0,8,0,0.25,0.13,a,,14,2026-12-08
+564,Kjell,Scherpen,Scherpen,Ipswich,Goalkeeper,360,4,0,0,0,10,0,0.0,0.01,a,,14,2026-12-08
+319,Sam,Szmodics,Szmodics,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Derby County on loan for the rest of the season,14,2026-12-08
+312,Jack,Taylor,Taylor,Ipswich,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+321,Sindre,Walle Egeli,Walle Egeli,Ipswich,Attack,19,0,0,0,0,0,0,0.1,0.0,a,,14,2026-12-08
+300,Christian,Walton,Walton,Ipswich,Goalkeeper,900,10,0,0,0,18,1,0.0,0.04,a,,14,2026-12-08
+554,Kayne,van Oevelen,Van Oevelen,Ipswich,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Valencia on loan for the rest of the season,14,2026-12-08
+337,Brenden,Aaronson,Aaronson,Leeds,Midfield,379,3,1,0,2,5,0,0.23,0.06,a,,14,2026-12-08
+338,Ethan,Ampadu,Ampadu,Leeds,Midfield,1260,14,0,3,5,12,4,0.59,0.88,a,,14,2026-12-08
+345,Tanaka,Ao,Tanaka,Leeds,Midfield,907,12,0,2,5,9,2,1.87,0.16,a,,14,2026-12-08
+648,Jean-Mattéo,Bahoya,Bahoya,Leeds,Midfield,11,0,0,0,0,1,0,0.02,0.03,a,,14,2026-12-08
+641,Melvin,Bard,Bard,Leeds,Defender,161,1,0,0,0,3,0,0.0,0.04,a,,14,2026-12-08
+327,Jaka,Bijol,Bijol,Leeds,Defender,259,3,0,0,2,2,0,0.13,0.0,a,,14,2026-12-08
+330,Jayden,Bogle,Bogle,Leeds,Defender,1075,13,2,1,7,8,5,2.43,1.09,a,,14,2026-12-08
+333,Sebastiaan,Bornauw,Bornauw,Leeds,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Hamburg SV on loan for the rest of the season,14,2026-12-08
+625,Alex,Cairns,Cairns,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+346,Dominic,Calvert-Lewin,Calvert-Lewin,Leeds,Attack,1209,14,7,2,6,11,3,7.03,0.73,a,,14,2026-12-08
+604,Alfie,Cresswell,Cresswell,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+598,Nico,Elvedi,Elvedi,Leeds,Defender,1028,11,0,1,3,12,1,0.66,0.95,a,,14,2026-12-08
+341,Wilfried,Gnonto,Gnonto,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined ACF Fiorentina on loan for the rest of the season,14,2026-12-08
+344,Ilia,Gruev,Gruev,Leeds,Midfield,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+331,Gabriel,Gudmundsson,Gudmundsson,Leeds,Defender,893,11,0,2,4,7,2,0.21,0.64,a,,14,2026-12-08
+342,Jack,Harrison,Harrison,Leeds,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined New England Revolution permanently,14,2026-12-08
+343,Daniel,James,James,Leeds,Midfield,161,1,0,0,0,2,0,0.41,0.05,i,Hamstring injury - Unknown return date,14,2026-12-08
+349,Mateo,Joseph Fernández-Regatillo,Mateo Joseph,Leeds,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+332,James,Justin,Justin,Leeds,Defender,1181,14,1,0,5,11,2,0.83,1.4,a,,14,2026-12-08
+603,Jayden,Lienou,Lienou,Leeds,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+339,Sean,Longstaff,Longstaff,Leeds,Midfield,402,5,2,1,3,5,2,1.08,0.61,a,,14,2026-12-08
+334,Tarik,Muharemović,Muharemović,Leeds,Defender,1260,14,0,2,5,12,1,0.85,0.31,a,,14,2026-12-08
+347,Lukas,Nmecha,Nmecha,Leeds,Attack,244,1,0,2,1,2,0,0.78,0.36,a,,14,2026-12-08
+336,Noah,Okafor,Okafor,Leeds,Midfield,735,10,4,0,4,7,1,1.4,0.71,d,Knock - 75% chance of playing,14,2026-12-08
+326,Lucas Estella,Perri,Perri,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Torino on loan for the rest of the season,14,2026-12-08
+348,Joël,Piroe,Piroe,Leeds,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Ham United on loan for the rest of the season,14,2026-12-08
+329,Joe,Rodon,Rodon,Leeds,Defender,218,3,0,0,1,2,0,0.1,0.06,a,,14,2026-12-08
+335,Anton,Stach,Stach,Leeds,Midfield,771,7,1,0,3,7,0,1.54,0.71,a,,14,2026-12-08
+385,James,Trafford,Trafford,Leeds,Goalkeeper,1260,14,0,0,5,12,0,0.0,0.02,a,,14,2026-12-08
+260,Harry,Wilson,Wilson,Leeds,Midfield,405,3,0,1,2,2,2,0.47,0.36,a,,14,2026-12-08
+629,Michael,Zetterer,Zetterer,Leeds,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+579,Ronald,Araujo,Araujo,Liverpool,Defender,929,11,0,0,6,7,4,1.16,0.42,a,,14,2026-12-08
+376,Stefan,Bajčetić Maquieira,Bajcetic,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Celta Vigo permanently,14,2026-12-08
+627,Bradley,Barcola,Barcola,Liverpool,Midfield,809,10,1,4,5,9,4,2.84,1.65,s,Suspended until 19 Dec,14,2026-12-08
+350,Alisson,Becker,A.Becker,Liverpool,Goalkeeper,1260,14,0,0,5,15,1,0.0,0.01,a,,14,2026-12-08
+360,Conor,Bradley,Bradley,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Expected back 12 Dec,14,2026-12-08
+678,Luke,Chambers,Chambers,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+370,Federico,Chiesa,Chiesa,Liverpool,Midfield,2,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+382,Jayden,Danns,Danns,Liverpool,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+355,Harvey,Davies,Davies,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+380,Hugo,Ekitiké,Ekitiké,Liverpool,Attack,0,0,0,0,0,0,0,0.0,0.0,i,Achilles injury - Unknown return date,14,2026-12-08
+383,Harvey,Elliott,Elliott,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Valencia on loan for the rest of the season,14,2026-12-08
+357,Jeremie,Frimpong,Frimpong,Liverpool,Defender,289,3,0,0,0,6,1,0.06,0.53,d,Illness - 75% chance of playing,14,2026-12-08
+367,Cody,Gakpo,Gakpo,Liverpool,Midfield,601,7,1,3,4,5,0,1.24,1.91,d,Calf injury - 50% chance of playing,14,2026-12-08
+359,Joe,Gomez,Gomez,Liverpool,Defender,26,0,0,0,0,2,0,0.1,0.0,a,,14,2026-12-08
+371,Ryan,Gravenberch,Gravenberch,Liverpool,Midfield,341,4,0,1,1,5,0,0.17,0.17,i,Foot injury - Unknown return date,14,2026-12-08
+379,Alexander,Isak,Isak,Liverpool,Attack,1074,13,7,1,6,9,1,7.5,0.64,a,,14,2026-12-08
+362,Jeremy,Jacquet,Jacquet,Liverpool,Defender,1222,14,0,0,5,15,2,0.89,0.36,a,,14,2026-12-08
+354,Vitezslav,Jaros,Jaros,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+373,Curtis,Jones,C.Jones,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Internazionale permanently,14,2026-12-08
+358,Milos,Kerkez,Kerkez,Liverpool,Defender,1119,12,0,0,4,14,3,0.19,0.56,a,,14,2026-12-08
+381,Lewis,Koumas,Koumas,Liverpool,Midfield,174,1,0,0,0,5,0,0.53,0.04,a,,14,2026-12-08
+363,Giovanni,Leoni,Leoni,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Expected back 12 Dec,14,2026-12-08
+361,Wellity,Lucky,Lucky,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+372,Alexis,Mac Allister,Mac Allister,Liverpool,Midfield,1007,11,1,1,4,10,5,1.38,1.34,s,Suspended until 19 Dec,14,2026-12-08
+351,Giorgi,Mamardashvili,Mamardashvili,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+378,James,McConnell,McConnell,Liverpool,Midfield,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+377,Victor,Munoz,Munoz,Liverpool,Midfield,656,7,3,2,1,11,3,1.71,0.64,a,,14,2026-12-08
+369,Rio,Ngumoha,Ngumoha,Liverpool,Midfield,406,4,1,1,1,7,0,1.07,1.89,a,,14,2026-12-08
+375,Trey,Nyoni,Nyoni,Liverpool,Midfield,360,2,0,0,0,8,2,0.27,0.37,a,,14,2026-12-08
+353,Armin,Pecsi,Pecsi,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined TSV Hartberg on loan for the rest of the season,14,2026-12-08
+365,Calvin,Ramsay,Ramsay,Liverpool,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined St Mirren on loan for the rest of the season,14,2026-12-08
+368,Dominik,Szoboszlai,Szoboszlai,Liverpool,Midfield,931,11,3,1,5,9,1,2.44,2.31,a,,14,2026-12-08
+364,Kostas,Tsimikas,Tsimikas,Liverpool,Defender,137,2,0,0,0,1,0,0.04,0.14,a,,14,2026-12-08
+374,Endo,Wataru,Endo,Liverpool,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+366,Florian,Wirtz,Wirtz,Liverpool,Midfield,1141,14,3,7,5,12,1,2.83,2.77,a,,14,2026-12-08
+352,Freddie,Woodman,Woodman,Liverpool,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+356,Virgil,van Dijk,Virgil,Liverpool,Defender,1260,14,0,0,5,15,3,0.75,0.52,a,,14,2026-12-08
+394,Max,Alleyne,Alleyne,Man City,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Burnley on loan for the rest of the season,14,2026-12-08
+481,Elliot,Anderson,Anderson,Man City,Midfield,1130,13,1,1,4,16,3,0.58,1.92,a,,14,2026-12-08
+628,Allan,Andrade Elias,Allan,Man City,Midfield,41,0,0,0,0,0,0,0.02,0.04,a,,14,2026-12-08
+392,Rayan,Aït-Nouri,Aït-Nouri,Man City,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+386,Marcus,Bettinelli,Bettinelli,Man City,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+616,Ayyoub,Bouaddi,Bouaddi,Man City,Midfield,475,5,0,1,1,7,1,0.1,0.42,a,,14,2026-12-08
+622,Kaden,Braithwaite,Braithwaite,Man City,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+399,Rayan,Cherki,Cherki,Man City,Midfield,595,7,5,2,2,9,2,2.04,1.88,a,,14,2026-12-08
+400,Jérémy,Doku,Doku,Man City,Midfield,656,7,1,3,1,10,0,1.0,2.2,a,,14,2026-12-08
+384,Gianluigi,Donnarumma,Donnarumma,Man City,Goalkeeper,1260,14,0,0,4,17,2,0.0,0.0,a,,14,2026-12-08
+407,Claudio,Echeverri,Echeverri,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Benfica on loan for the rest of the season,14,2026-12-08
+155,Enzo,Fernández,Enzo,Man City,Midfield,837,10,3,0,5,11,2,2.49,1.59,a,,14,2026-12-08
+398,Phil,Foden,Foden,Man City,Midfield,488,5,1,2,0,7,1,2.53,1.81,a,,14,2026-12-08
+388,Marc,Guéhi,Guéhi,Man City,Defender,1080,13,1,1,4,14,2,0.95,0.89,a,,14,2026-12-08
+391,Joško,Gvardiol,Gvardiol,Man City,Defender,916,10,1,5,3,14,2,0.99,1.09,a,,14,2026-12-08
+411,Erling,Haaland,Haaland,Man City,Attack,1249,14,12,0,4,17,0,9.82,1.01,a,,14,2026-12-08
+402,Rodrigo 'Rodri',Hernandez Cascante,Rodrigo,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Barcelona permanently,14,2026-12-08
+393,Abdukodir,Khusanov,Khusanov,Man City,Defender,822,9,0,0,2,12,1,0.15,0.34,a,,14,2026-12-08
+406,Mateo,Kovačić,Kovačić,Man City,Midfield,173,2,0,1,0,2,0,0.24,0.26,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+395,Rico,Lewis,Lewis,Man City,Defender,101,1,0,0,0,2,0,0.17,0.03,a,,14,2026-12-08
+621,Ryan,McAidoo,McAidoo,Man City,Midfield,32,0,0,0,0,0,1,0.1,0.07,a,,14,2026-12-08
+410,Jeremy,Monga,Monga,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Swansea City on loan for the rest of the season,14,2026-12-08
+409,Divine,Mukasa,Mukasa,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,has joined West Ham on loan for the rest of the seaon.,14,2026-12-08
+237,Iliman,Ndiaye,Ndiaye,Man City,Midfield,1034,13,0,5,3,14,1,2.08,1.97,a,,14,2026-12-08
+389,Matheus,Nunes,Matheus N.,Man City,Defender,783,8,0,0,3,9,0,0.15,0.66,a,,14,2026-12-08
+387,Nico,O'Reilly,O'Reilly,Man City,Defender,543,6,0,1,2,6,1,1.56,0.7,a,,14,2026-12-08
+408,Kalvin,Phillips,Phillips,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Sheffield United on loan for the rest of the season,14,2026-12-08
+404,Tijjani,Reijnders,Reijnders,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Al Qadsiah permanently,14,2026-12-08
+587,Gerónimo,Rulli,Rulli,Man City,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+653,Floyd,Samba,Samba,Man City,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+397,Antoine,Semenyo,Semenyo,Man City,Midfield,646,7,2,3,4,6,0,0.8,1.55,a,,14,2026-12-08
+396,Vitor,de Oliveira Nunes dos Reis,Vitor Reis,Man City,Defender,1,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+390,Rúben,dos Santos Gato Alves Dias,Rúben,Man City,Defender,1080,12,0,0,3,15,0,0.92,0.91,a,,14,2026-12-08
+424,Harry,Amass,Amass,Man United,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+131,Carlos,Baleba,Baleba,Man United,Midfield,232,3,0,0,0,6,0,0.14,0.05,i,Hamstring injury - Expected back 1 Feb,14,2026-12-08
+413,Altay,Bayındır,Bayindir,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Celta Vigo on loan for the rest of the season,14,2026-12-08
+426,Bruno,Borges Fernandes,B.Fernandes,Man United,Midfield,1170,13,5,4,0,27,3,4.93,3.38,a,,14,2026-12-08
+436,Toby,Collyer,Collyer,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Brom permanently,14,2026-12-08
+417,Diogo,Dalot Teixeira,Dalot,Man United,Defender,997,11,0,1,0,25,2,0.37,1.1,a,,14,2026-12-08
+325,Karl,Darlow,Darlow,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+431,Amad,Diallo,Amad,Man United,Midfield,471,7,0,0,0,13,0,1.48,0.54,a,,14,2026-12-08
+415,Patrick,Dorgu,Dorgu,Man United,Midfield,394,5,1,2,0,11,2,1.8,0.4,a,,14,2026-12-08
+434,Jack,Fletcher,J.Fletcher,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+438,Tyler,Fletcher,Fletcher,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+425,Tyler,Fredricson,Fredricson,Man United,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lausanne-Sport permanently,14,2026-12-08
+414,Tom,Heaton,Heaton,Man United,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+421,Ayden,Heaven,Heaven,Man United,Defender,278,2,0,0,0,8,2,0.12,0.05,a,,14,2026-12-08
+435,Shea,Lacey,Lacey,Man United,Midfield,66,0,0,0,0,2,0,0.13,0.14,a,,14,2026-12-08
+412,Senne,Lammens,Lammens,Man United,Goalkeeper,1260,14,0,0,0,30,0,0.0,0.04,a,,14,2026-12-08
+418,Harry,Maguire,Maguire,Man United,Defender,1089,12,0,1,0,24,5,0.86,0.6,d,Unspecified injury - 50% chance of playing,14,2026-12-08
+432,Kobbie,Mainoo,Mainoo,Man United,Midfield,832,9,0,1,0,20,1,0.51,0.84,d,Illness - 75% chance of playing,14,2026-12-08
+437,Bendito,Mantato,Bendito Mantato,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+419,Lisandro,Martínez,Martinez,Man United,Defender,791,10,0,0,0,17,2,0.29,0.88,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+422,Noussair,Mazraoui,Mazraoui,Man United,Defender,271,2,0,1,0,11,0,0.24,0.13,a,,14,2026-12-08
+427,Bryan,Mbeumo,Mbeumo,Man United,Midfield,1078,12,4,2,0,25,2,5.5,2.21,a,,14,2026-12-08
+430,Mason,Mount,Mount,Man United,Midfield,286,2,0,0,0,7,0,1.32,0.22,a,,14,2026-12-08
+162,Andrey,Nascimento dos Santos,Andrey Santos,Man United,Midfield,435,5,0,0,0,12,3,0.24,0.35,a,,14,2026-12-08
+441,Chido,Obi,Obi,Man United,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Willem II on loan for the rest of the season,14,2026-12-08
+429,Marcus,Rashford,Rashford,Man United,Midfield,352,4,0,0,1,3,0,0.78,0.43,d,Hip injury - 75% chance of playing,14,2026-12-08
+428,Matheus,Santos Carneiro da Cunha,Cunha,Man United,Midfield,872,10,3,4,1,19,0,2.45,1.52,a,,14,2026-12-08
+439,Benjamin,Sesko,Šeško,Man United,Attack,76,0,1,0,0,3,0,0.39,0.01,i,Shin injury - Unknown return date,14,2026-12-08
+423,Luke,Shaw,Shaw,Man United,Defender,605,7,1,1,0,10,2,0.63,0.75,d,Unspecified injury - 75% chance of playing,14,2026-12-08
+43,Youri,Tielemans,Tielemans,Man United,Midfield,963,13,1,1,0,22,1,1.07,1.27,a,,14,2026-12-08
+433,Manuel,Ugarte Ribeiro,Ugarte,Man United,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+420,Leny,Yoro,Yoro,Man United,Defender,630,9,0,0,0,22,1,0.18,0.39,i,Hamstring injury - Unknown return date,14,2026-12-08
+440,Joshua,Zirkzee,Zirkzee,Man United,Attack,300,2,1,0,0,7,1,1.11,0.58,a,,14,2026-12-08
+416,Matthijs,de Ligt,De Ligt,Man United,Defender,256,2,0,0,0,6,1,0.16,0.11,a,,14,2026-12-08
+458,Joelinton Cássio,Apolinário de Lira,Joelinton,Newcastle,Midfield,305,3,0,0,1,4,2,0.16,0.13,a,,14,2026-12-08
+559,Aladji,Bamba,Bamba,Newcastle,Midfield,34,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-08
+453,Harvey,Barnes,Barnes,Newcastle,Midfield,1246,14,6,3,3,20,1,4.71,1.53,a,,14,2026-12-08
+447,Sven,Botman,Botman,Newcastle,Defender,631,7,1,0,1,14,2,0.21,0.22,a,,14,2026-12-08
+448,Dan,Burn,Burn,Newcastle,Defender,632,7,0,0,2,6,3,0.46,0.22,a,,14,2026-12-08
+593,Amar,Dedic,Dedić,Newcastle,Defender,794,9,0,2,2,14,2,0.18,0.4,s,Suspended until 19 Dec,14,2026-12-08
+454,Anthony,Elanga,Elanga,Newcastle,Midfield,629,7,2,1,2,7,2,1.21,0.86,a,,14,2026-12-08
+634,Matias,Fernandez-Pardo,Fernandez-Pardo,Newcastle,Attack,328,4,0,0,0,10,0,0.62,0.26,a,,14,2026-12-08
+443,Mark,Gillespie,Gillespie,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+405,Nico,González Iglesias,N.Gonzalez,Newcastle,Midfield,592,8,0,1,3,9,3,0.05,0.64,a,,14,2026-12-08
+449,Lewis,Hall,Hall,Newcastle,Defender,1259,14,1,1,3,20,2,0.66,1.4,a,,14,2026-12-08
+567,Lukás,Hornícek,Horníček,Newcastle,Goalkeeper,1260,14,0,0,3,20,1,0.03,0.0,a,,14,2026-12-08
+444,Ewen,Jaouen,Jaouen,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,i,Hamstring injury - Unknown return date,14,2026-12-08
+450,Tino,Livramento,Livramento,Newcastle,Defender,183,2,0,1,1,2,1,0.02,0.01,d,Hamstring injury - 75% chance of playing,14,2026-12-08
+459,Lewis,Miley,L.Miley,Newcastle,Midfield,933,11,0,0,2,16,2,0.33,0.54,a,,14,2026-12-08
+659,Mason,Miley,Miley,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+665,Michael,Mills,Mills,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+451,Alex,Murphy,A.Murphy,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Kaiserslautern on loan for the rest of the season,14,2026-12-08
+457,Jacob,Murphy,J.Murphy,Newcastle,Midfield,531,6,1,1,1,10,3,0.34,1.17,a,,14,2026-12-08
+466,Sean,Neave,Neave,Newcastle,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Wolves on loan for the rest of the season,14,2026-12-08
+465,William,Osula,Osula,Newcastle,Attack,651,8,1,2,3,8,2,0.84,0.35,a,,14,2026-12-08
+663,Miodrag,Pivas,Pivas,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+442,Nick,Pope,Pope,Newcastle,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+456,Jacob,Ramsey,J.Ramsey,Newcastle,Midfield,368,3,1,0,2,3,3,0.42,0.31,a,,14,2026-12-08
+664,Vakhtang,Salia,Salia,Newcastle,Attack,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+446,Fabian,Schär,Schär,Newcastle,Defender,210,2,0,0,1,3,3,0.12,0.04,a,,14,2026-12-08
+609,Leo,Shahar,Shahar,Newcastle,Defender,0,0,0,0,0,0,0,0.0,0.0,u,has joined Arouca on loan for the rest of the seaon.,14,2026-12-08
+462,Sean,Steur,Steur,Newcastle,Midfield,372,4,0,0,2,6,0,0.06,0.12,d,Illness - 75% chance of playing,14,2026-12-08
+445,Malick,Thiaw,Thiaw,Newcastle,Defender,1075,12,1,1,2,19,1,0.6,1.0,a,,14,2026-12-08
+666,Kyran,Thompson,Thompson,Newcastle,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+461,Bazoumana,Touré,Touré,Newcastle,Midfield,118,0,1,0,0,3,0,0.37,0.28,a,,14,2026-12-08
+460,Joe,Willock,Willock,Newcastle,Midfield,844,11,2,2,4,13,0,2.6,0.46,a,,14,2026-12-08
+464,Yoane,Wissa,Wissa,Newcastle,Attack,761,8,1,1,2,12,4,3.48,0.19,a,,14,2026-12-08
+463,Nick,Woltemade,Woltemade,Newcastle,Attack,19,0,0,1,0,0,0,0.02,0.01,u,Has joined Juventus on loan for the rest of the season,14,2026-12-08
+477,Zach,Abbott,Abbott,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Southampton on loan for the rest of the season,14,2026-12-08
+473,Ola,Aina,Aina,Nott'm Forest,Defender,441,6,0,0,1,7,3,0.06,0.54,a,,14,2026-12-08
+485,Dilane,Bakwa,Bakwa,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Lille on loan for the rest of the season,14,2026-12-08
+590,Steven,Benda,Benda,Nott'm Forest,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+479,Tyler,Bindon,Bindon,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Charlton Athletic on loan for the rest of the season,14,2026-12-08
+472,Murillo,Costa dos Santos,Murillo,Nott'm Forest,Defender,1259,14,0,1,2,18,4,1.4,0.72,a,,14,2026-12-08
+167,Liam,Delap,Delap,Nott'm Forest,Attack,910,11,3,1,1,14,5,3.18,0.77,a,,14,2026-12-08
+581,Ousmane,Diomande,Diomande,Nott'm Forest,Defender,523,6,0,0,1,7,1,0.27,0.02,a,,14,2026-12-08
+487,Nicolás,Domínguez,Dominguez,Nott'm Forest,Midfield,74,1,0,0,1,0,0,0.0,0.01,i,Muscular injury - Expected back 30 Dec,14,2026-12-08
+480,Morgan,Gibbs-White,Gibbs-White,Nott'm Forest,Midfield,1170,13,3,4,2,17,0,4.85,3.13,a,,14,2026-12-08
+482,Callum,Hudson-Odoi,Hudson-Odoi,Nott'm Forest,Midfield,56,0,0,0,0,0,0,0.2,0.09,a,,14,2026-12-08
+484,Omari,Hutchinson,Hutchinson,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined AC Milan on loan for the rest of the season,14,2026-12-08
+493,Arnaud,Kalimuendo,Kalimuendo,Nott'm Forest,Attack,67,0,0,0,0,2,0,0.03,0.0,a,,14,2026-12-08
+468,John Victor,Maciel Furtado,John,Nott'm Forest,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+491,Igor Jesus,Maciel da Cruz,Igor Jesus,Nott'm Forest,Attack,526,5,2,0,1,5,2,2.14,0.14,a,,14,2026-12-08
+486,James,McAtee,McAtee,Nott'm Forest,Midfield,995,12,0,0,2,16,4,1.43,1.79,i,Hamstring injury - Expected back 2 Jan,14,2026-12-08
+679,Grady,McDonnell,McDonnell,Nott'm Forest,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+471,Nikola,Milenković,Milenković,Nott'm Forest,Defender,720,8,0,0,1,11,2,0.21,0.14,a,,14,2026-12-08
+201,Daniel,Muñoz Mejía,Muñoz,Nott'm Forest,Defender,987,11,0,2,1,16,2,1.1,1.01,a,,14,2026-12-08
+483,Dan,Ndoye,Ndoye,Nott'm Forest,Midfield,735,11,2,0,2,11,2,2.68,1.38,a,,14,2026-12-08
+478,Luca,Netz,Netz,Nott'm Forest,Defender,97,0,0,0,0,1,1,0.0,0.03,a,,14,2026-12-08
+474,Jair,Paula da Cunha Filho,Jair Cunha,Nott'm Forest,Defender,1074,12,1,0,2,14,2,0.65,0.16,a,,14,2026-12-08
+476,Omar,Richards,O.Richards,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+470,Felipe,Rodrigues da Silva,Morato,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined West Ham on loan for the rest of the season,14,2026-12-08
+488,Ibrahim,Sangaré,I.Sangaré,Nott'm Forest,Midfield,203,1,0,0,0,3,1,0.09,0.08,a,,14,2026-12-08
+475,Nicolò,Savona,Savona,Nott'm Forest,Defender,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+558,Xaver,Schlager,Schlager,Nott'm Forest,Midfield,1064,12,0,2,2,14,1,0.49,1.04,a,,14,2026-12-08
+467,Matz,Sels,Sels,Nott'm Forest,Goalkeeper,1260,14,0,0,2,18,0,0.0,0.07,a,,14,2026-12-08
+469,Neco,Williams,N.Williams,Nott'm Forest,Defender,1212,14,1,1,2,18,1,1.06,1.35,a,,14,2026-12-08
+490,Chris,Wood,Wood,Nott'm Forest,Attack,198,0,0,0,0,3,0,1.65,0.02,a,,14,2026-12-08
+489,Ryan,Yates,Yates,Nott'm Forest,Midfield,306,4,1,0,0,5,0,0.65,0.04,a,,14,2026-12-08
+546,Simon,Adingra,Adingra,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Ajax on loan for the rest of the season,14,2026-12-08
+613,Jules,Ahoka,Ahoka,Sunderland,Midfield,471,4,0,0,3,4,1,0.38,0.24,a,,14,2026-12-08
+535,Omar,Alderete,Alderete,Sunderland,Defender,209,2,0,0,0,6,1,0.02,0.02,d,Illness - 75% chance of playing,14,2026-12-08
+551,Nilson,Angulo,N.Angulo,Sunderland,Midfield,591,8,1,1,2,12,3,0.79,0.33,a,,14,2026-12-08
+651,Juan,Angulo,J.Angulo,Sunderland,Attack,9,0,0,0,0,1,0,0.0,0.0,a,,14,2026-12-08
+532,Daniel,Ballard,Ballard,Sunderland,Defender,450,5,0,0,1,10,2,0.31,0.16,i,Hamstring injury - Unknown return date,14,2026-12-08
+550,Djiamgone Jocelin Ta,Bi,Jocelin.T,Sunderland,Midfield,25,0,0,0,0,1,0,0.0,0.03,a,,14,2026-12-08
+552,Brian,Brobbey,Brobbey,Sunderland,Attack,619,8,3,1,3,12,2,4.21,0.13,d,Muscular injury - 50% chance of playing,14,2026-12-08
+673,Alan,Browne,Browne,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+501,Kevin,Danso,Danso,Sunderland,Defender,556,7,0,0,1,14,1,0.3,0.22,a,,14,2026-12-08
+543,Habib,Diarra,Diarra,Sunderland,Midfield,70,0,0,1,0,1,0,0.03,0.16,d,Muscular injury - 50% chance of playing,14,2026-12-08
+531,Melker,Ellborg,Ellborg,Sunderland,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+646,Malick,Fofana,Fofana,Sunderland,Midfield,145,0,0,0,0,4,0,0.42,0.03,a,,14,2026-12-08
+538,Leo Fuhr,Hjelde,Hjelde,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined KV Mechelen on loan for the rest of the season,14,2026-12-08
+534,Trai,Hume,Hume,Sunderland,Defender,1000,11,1,1,5,13,3,1.4,0.48,a,,14,2026-12-08
+553,Wilson,Isidor,Isidor,Sunderland,Attack,584,5,2,2,2,9,0,2.81,0.23,a,,14,2026-12-08
+677,Jenson,Jones,Jones,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+542,Enzo,Le Fée,E.Le Fée,Sunderland,Midfield,1021,12,3,1,4,16,1,3.99,1.95,i,Knee injury - Expected back 13 Dec,14,2026-12-08
+536,Reinildo,Mandava,Reinildo,Sunderland,Defender,1152,13,0,0,5,15,1,0.03,0.39,a,,14,2026-12-08
+540,Arthur,Masuaku,Masuaku,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Konyaspor permanently,14,2026-12-08
+541,Thomas,Meunier,Meunier,Sunderland,Defender,635,9,0,1,3,10,1,0.49,0.66,s,Suspended until 20 Dec,14,2026-12-08
+533,Nordi,Mukiele,Mukiele,Sunderland,Defender,1040,12,0,0,4,15,2,0.97,0.56,a,,14,2026-12-08
+547,Romaine,Mundle,Mundle,Sunderland,Midfield,1,0,0,0,0,0,0,0.17,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+612,Dayann,Méthalie,Methalie,Sunderland,Defender,108,1,0,0,0,7,1,0.03,0.01,a,,14,2026-12-08
+539,Luke,O'Nien,O'Nien,Sunderland,Defender,727,8,0,1,4,8,2,0.33,0.28,a,,14,2026-12-08
+530,Anthony,Patterson,Patterson,Sunderland,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Wrexham permanently,14,2026-12-08
+675,Tom,Proctor,Proctor,Sunderland,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+548,Chris,Rigg,Rigg,Sunderland,Midfield,430,5,0,0,2,9,1,0.42,0.25,a,,14,2026-12-08
+529,Robin,Roefs,Roefs,Sunderland,Goalkeeper,1260,14,0,0,5,21,0,0.0,0.05,a,,14,2026-12-08
+545,Noah,Sadiki,Sadiki,Sunderland,Midfield,1195,14,0,0,5,20,2,0.59,0.53,a,,14,2026-12-08
+537,Jenson,Seelt,Seelt,Sunderland,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Swansea City on loan for the rest of the season,14,2026-12-08
+549,Chemsdine,Talbi,Talbi,Sunderland,Midfield,462,5,0,0,3,4,0,0.54,0.49,a,,14,2026-12-08
+668,Tymur,Tutierov,Tutierov,Sunderland,Midfield,92,1,0,0,0,2,0,0.02,0.0,a,,14,2026-12-08
+544,Granit,Xhaka,Xhaka,Sunderland,Midfield,813,10,0,1,2,17,2,0.15,1.82,i,Calf injury - Unknown return date,14,2026-12-08
+147,Tosin,Adarabioyo,Tosin,Tottenham,Defender,75,1,0,0,0,1,0,0.0,0.02,a,,14,2026-12-08
+495,Brandon,Austin,Austin,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+516,Rodrigo,Bentancur,Bentancur,Tottenham,Midfield,586,6,0,0,3,9,1,0.5,0.2,a,,14,2026-12-08
+520,Lucas,Bergvall,Bergvall,Tottenham,Midfield,233,2,1,0,1,3,0,0.18,0.31,a,,14,2026-12-08
+509,Jun'ai,Byfield,Byfield,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+508,Ben,Davies,Davies,Tottenham,Defender,22,0,1,0,0,0,0,0.04,0.0,a,,14,2026-12-08
+497,Martin,Dubravka,Dubravka,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+525,Mateus,Fernandes,Fernandes,Tottenham,Midfield,694,8,0,1,5,5,3,0.38,1.04,a,,14,2026-12-08
+519,Conor,Gallagher,Gallagher,Tottenham,Midfield,470,5,1,0,2,5,3,1.43,0.33,a,,14,2026-12-08
+522,Archie,Gray,Gray,Tottenham,Midfield,894,10,1,0,3,11,2,0.57,0.76,a,,14,2026-12-08
+671,Luca,Gunter,Gunter,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+496,Antonín,Kinský,Kinsky,Tottenham,Goalkeeper,1260,14,0,0,6,13,0,0.0,0.0,a,,14,2026-12-08
+512,Mohammed,Kudus,Kudus,Tottenham,Midfield,832,8,1,3,5,6,1,1.53,1.25,a,,14,2026-12-08
+521,Dejan,Kulusevski,Kulusevski,Tottenham,Midfield,63,0,0,0,0,1,0,0.05,0.05,a,,14,2026-12-08
+515,James,Maddison,Maddison,Tottenham,Midfield,396,5,3,0,3,3,2,1.44,0.36,a,,14,2026-12-08
+401,Omar,Marmoush,Marmoush,Tottenham,Attack,833,10,1,1,6,8,0,1.18,0.42,a,,14,2026-12-08
+523,Mikey,Moore,Moore,Tottenham,Midfield,89,1,0,0,0,4,0,0.4,0.02,u,Has joined FC Köln on loan for the rest of the season,14,2026-12-08
+403,Sávio,Moreira de Oliveira,Sávio,Tottenham,Midfield,355,4,0,0,2,4,0,0.59,0.95,i,Hamstring injury - Unknown return date,14,2026-12-08
+578,Mykhailo,Mudryk,Mudryk,Tottenham,Midfield,16,0,0,0,0,0,0,0.0,0.0,i,Ankle injury - Unknown return date,14,2026-12-08
+517,Wilson,Odobert,Odobert,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+524,Callum,Olusesi,Olusesi,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+507,Ashley,Phillips,Phillips,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Middlesbrough permanently,14,2026-12-08
+499,Pedro,Porro Sauceda,Pedro Porro,Tottenham,Defender,557,7,0,1,3,4,1,0.89,0.66,a,,14,2026-12-08
+502,Andrew,Robertson,Robertson,Tottenham,Defender,872,10,0,4,4,10,0,0.27,2.3,a,,14,2026-12-08
+500,Cristian,Romero,Romero,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Atletico Madrid permanently,14,2026-12-08
+510,James,Rowswell,Rowswell,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,a,,14,2026-12-08
+518,Pape Matar,Sarr,P.M.Sarr,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season,14,2026-12-08
+528,Dane,Scarlett,Scarlett,Tottenham,Attack,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Leyton Orient permanently,14,2026-12-08
+498,Marcos,Senesi Barón,Senesi,Tottenham,Defender,313,3,0,0,1,4,0,0.0,0.15,a,,14,2026-12-08
+513,Xavi,Simons,Xavi,Tottenham,Midfield,0,0,0,0,0,0,0,0.0,0.0,i,Knee injury - Unknown return date,14,2026-12-08
+526,Dominic,Solanke-Mitchell,Solanke,Tottenham,Attack,730,8,2,1,4,5,1,3.32,0.21,a,,14,2026-12-08
+505,Djed,Spence,Spence,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Internazionale permanently,14,2026-12-08
+514,Mathys,Tel,Tel,Tottenham,Midfield,477,6,1,0,3,4,0,0.66,0.53,i,Ankle injury - Unknown return date,14,2026-12-08
+455,Sandro,Tonali,Tonali,Tottenham,Midfield,1147,13,0,1,5,13,2,1.38,1.55,a,,14,2026-12-08
+506,Destiny,Udogie,Udogie,Tottenham,Defender,323,4,0,0,2,3,1,0.0,0.83,a,,14,2026-12-08
+494,Guglielmo,Vicario,Vicario,Tottenham,Goalkeeper,0,0,0,0,0,0,0,0.0,0.0,u,Has joined Juventus on loan for the rest of the season,14,2026-12-08
+601,Luca,Williams-Barnett,Williams-Barnett,Tottenham,Midfield,269,3,1,1,1,2,1,1.13,0.54,a,,14,2026-12-08
+527,Richarlison,de Andrade,Richarlison,Tottenham,Attack,67,1,0,0,0,3,0,0.0,0.0,u,not included in squad.,14,2026-12-08
+511,João Victor,de Souza Menezes,Souza,Tottenham,Defender,0,0,0,0,0,0,0,0.0,0.0,u,Has joined FC Porto on loan for the rest of the season,14,2026-12-08
+112,Jan Paul,van Hecke,Van Hecke,Tottenham,Defender,1215,14,2,0,6,13,3,1.81,0.9,a,,14,2026-12-08
+503,Micky,van de Ven,Van de Ven,Tottenham,Defender,1006,11,0,0,5,9,4,0.75,0.27,a,,14,2026-12-08
