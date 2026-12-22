@@ -108,4 +108,14 @@ date,round,home,away,p_home,p_draw,p_away,result,odds_h,odds_d,odds_a
 2026-12-20,Matchday 16,Brighton,Ipswich,0.7656,0.1621,0.0723,H,1.3,5.53,8.72
 2026-12-20,Matchday 16,Nott'm Forest,Everton,0.4344,0.2836,0.2821,H,2.14,3.3,3.41
 2026-12-20,Matchday 16,Sunderland,Crystal Palace,0.4542,0.2754,0.2703,D,2.29,3.29,3.09
-2026-12-21,Matchday 16,Chelsea,Aston Villa,0.4195,0.2444,0.3361,,1.97,3.78,3.4
+2026-12-21,Matchday 16,Chelsea,Aston Villa,0.4195,0.2444,0.3361,A,1.97,3.78,3.4
+2026-12-26,Matchday 17,Aston Villa,Leeds,0.4451,0.276,0.2789,,,,
+2026-12-26,Matchday 17,Everton,Sunderland,0.4565,0.2955,0.248,,,,
+2026-12-26,Matchday 17,Fulham,Brighton,0.263,0.2683,0.4687,,,,
+2026-12-26,Matchday 17,Hull,Liverpool,0.3879,0.2789,0.3332,,,,
+2026-12-26,Matchday 17,Ipswich,Brentford,0.2074,0.2199,0.5727,,,,
+2026-12-26,Matchday 17,Newcastle,Man City,0.2426,0.2245,0.5329,,,,
+2026-12-26,Matchday 17,Tottenham,Bournemouth,0.3484,0.2882,0.3633,,,,
+2026-12-27,Matchday 17,Coventry,Chelsea,0.2726,0.2633,0.4642,,,,
+2026-12-27,Matchday 17,Crystal Palace,Arsenal,0.1212,0.21,0.6688,,,,
+2026-12-27,Matchday 17,Man United,Nott'm Forest,0.4757,0.259,0.2652,,,,
