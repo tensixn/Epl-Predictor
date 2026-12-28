@@ -116,6 +116,16 @@ date,round,home,away,p_home,p_draw,p_away,result,odds_h,odds_d,odds_a
 2026-12-26,Matchday 17,Ipswich,Brentford,0.2074,0.2199,0.5727,D,4.47,4.08,1.68
 2026-12-26,Matchday 17,Newcastle,Man City,0.2426,0.2245,0.5329,A,3.72,3.94,1.84
 2026-12-26,Matchday 17,Tottenham,Bournemouth,0.3484,0.2882,0.3633,H,2.22,3.5,3.02
-2026-12-27,Matchday 17,Coventry,Chelsea,0.2726,0.2633,0.4642,,4.62,4.27,1.63
-2026-12-27,Matchday 17,Crystal Palace,Arsenal,0.1212,0.21,0.6688,,6.69,4.76,1.41
-2026-12-27,Matchday 17,Man United,Nott'm Forest,0.4757,0.259,0.2652,,2.0,3.68,3.38
+2026-12-27,Matchday 17,Coventry,Chelsea,0.2726,0.2633,0.4642,A,4.62,4.27,1.63
+2026-12-27,Matchday 17,Crystal Palace,Arsenal,0.1212,0.21,0.6688,D,6.69,4.76,1.41
+2026-12-27,Matchday 17,Man United,Nott'm Forest,0.4757,0.259,0.2652,H,2.0,3.68,3.38
+2026-12-29,Matchday 18,Everton,Man City,0.1708,0.2224,0.6068,,,,
+2026-12-29,Matchday 18,Hull,Leeds,0.426,0.2955,0.2784,,,,
+2026-12-29,Matchday 18,Tottenham,Brighton,0.2747,0.2725,0.4528,,,,
+2026-12-30,Matchday 18,Aston Villa,Liverpool,0.4171,0.2621,0.3208,,,,
+2026-12-30,Matchday 18,Coventry,Brentford,0.2353,0.2667,0.4981,,,,
+2026-12-30,Matchday 18,Crystal Palace,Bournemouth,0.2827,0.267,0.4502,,,,
+2026-12-30,Matchday 18,Fulham,Arsenal,0.1599,0.2334,0.6068,,,,
+2026-12-30,Matchday 18,Ipswich,Chelsea,0.2274,0.2275,0.5452,,,,
+2026-12-30,Matchday 18,Man United,Sunderland,0.5071,0.2702,0.2227,,,,
+2026-12-30,Matchday 18,Newcastle,Nott'm Forest,0.4913,0.2661,0.2426,,,,
