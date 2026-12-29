@@ -119,13 +119,13 @@ date,round,home,away,p_home,p_draw,p_away,result,odds_h,odds_d,odds_a
 2026-12-27,Matchday 17,Coventry,Chelsea,0.2726,0.2633,0.4642,A,4.62,4.27,1.63
 2026-12-27,Matchday 17,Crystal Palace,Arsenal,0.1212,0.21,0.6688,D,6.69,4.76,1.41
 2026-12-27,Matchday 17,Man United,Nott'm Forest,0.4757,0.259,0.2652,H,2.0,3.68,3.38
-2026-12-29,Matchday 18,Everton,Man City,0.1708,0.2224,0.6068,,,,
-2026-12-29,Matchday 18,Hull,Leeds,0.426,0.2955,0.2784,,,,
-2026-12-29,Matchday 18,Tottenham,Brighton,0.2747,0.2725,0.4528,,,,
-2026-12-30,Matchday 18,Aston Villa,Liverpool,0.4171,0.2621,0.3208,,,,
-2026-12-30,Matchday 18,Coventry,Brentford,0.2353,0.2667,0.4981,,,,
-2026-12-30,Matchday 18,Crystal Palace,Bournemouth,0.2827,0.267,0.4502,,,,
-2026-12-30,Matchday 18,Fulham,Arsenal,0.1599,0.2334,0.6068,,,,
-2026-12-30,Matchday 18,Ipswich,Chelsea,0.2274,0.2275,0.5452,,,,
-2026-12-30,Matchday 18,Man United,Sunderland,0.5071,0.2702,0.2227,,,,
-2026-12-30,Matchday 18,Newcastle,Nott'm Forest,0.4913,0.2661,0.2426,,,,
+2026-12-29,Matchday 18,Everton,Man City,0.1708,0.2224,0.6068,,5.04,4.24,1.59
+2026-12-29,Matchday 18,Hull,Leeds,0.426,0.2955,0.2784,,4.56,3.54,1.79
+2026-12-29,Matchday 18,Tottenham,Brighton,0.2747,0.2725,0.4528,,3.14,3.41,2.23
+2026-12-30,Matchday 18,Aston Villa,Liverpool,0.4171,0.2621,0.3208,,2.52,3.79,2.47
+2026-12-30,Matchday 18,Coventry,Brentford,0.2353,0.2667,0.4981,,4.19,3.93,1.75
+2026-12-30,Matchday 18,Crystal Palace,Bournemouth,0.2827,0.267,0.4502,,3.46,3.69,1.98
+2026-12-30,Matchday 18,Fulham,Arsenal,0.1599,0.2334,0.6068,,6.32,4.36,1.47
+2026-12-30,Matchday 18,Ipswich,Chelsea,0.2274,0.2275,0.5452,,4.96,4.18,1.61
+2026-12-30,Matchday 18,Man United,Sunderland,0.5071,0.2702,0.2227,,1.55,4.29,5.36
+2026-12-30,Matchday 18,Newcastle,Nott'm Forest,0.4913,0.2661,0.2426,,2.07,3.49,3.38
