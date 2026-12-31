@@ -122,10 +122,20 @@ date,round,home,away,p_home,p_draw,p_away,result,odds_h,odds_d,odds_a
 2026-12-29,Matchday 18,Everton,Man City,0.1708,0.2224,0.6068,D,5.04,4.24,1.59
 2026-12-29,Matchday 18,Hull,Leeds,0.426,0.2955,0.2784,A,4.56,3.54,1.79
 2026-12-29,Matchday 18,Tottenham,Brighton,0.2747,0.2725,0.4528,D,3.14,3.41,2.23
-2026-12-30,Matchday 18,Aston Villa,Liverpool,0.4171,0.2621,0.3208,,2.52,3.79,2.47
-2026-12-30,Matchday 18,Coventry,Brentford,0.2353,0.2667,0.4981,,4.19,3.93,1.75
-2026-12-30,Matchday 18,Crystal Palace,Bournemouth,0.2827,0.267,0.4502,,3.46,3.69,1.98
-2026-12-30,Matchday 18,Fulham,Arsenal,0.1599,0.2334,0.6068,,6.32,4.36,1.47
-2026-12-30,Matchday 18,Ipswich,Chelsea,0.2274,0.2275,0.5452,,4.96,4.18,1.61
-2026-12-30,Matchday 18,Man United,Sunderland,0.5071,0.2702,0.2227,,1.55,4.29,5.36
-2026-12-30,Matchday 18,Newcastle,Nott'm Forest,0.4913,0.2661,0.2426,,2.07,3.49,3.38
+2026-12-30,Matchday 18,Aston Villa,Liverpool,0.4171,0.2621,0.3208,A,2.52,3.79,2.47
+2026-12-30,Matchday 18,Coventry,Brentford,0.2353,0.2667,0.4981,A,4.19,3.93,1.75
+2026-12-30,Matchday 18,Crystal Palace,Bournemouth,0.2827,0.267,0.4502,A,3.46,3.69,1.98
+2026-12-30,Matchday 18,Fulham,Arsenal,0.1599,0.2334,0.6068,A,6.32,4.36,1.47
+2026-12-30,Matchday 18,Ipswich,Chelsea,0.2274,0.2275,0.5452,A,4.96,4.18,1.61
+2026-12-30,Matchday 18,Man United,Sunderland,0.5071,0.2702,0.2227,H,1.55,4.29,5.36
+2026-12-30,Matchday 18,Newcastle,Nott'm Forest,0.4913,0.2661,0.2426,D,2.07,3.49,3.38
+2027-01-01,Matchday 19,Leeds,Everton,0.5403,0.2679,0.1918,,,,
+2027-01-02,Matchday 19,Arsenal,Ipswich,0.8617,0.1057,0.0326,,,,
+2027-01-02,Matchday 19,Bournemouth,Aston Villa,0.4394,0.2623,0.2982,,,,
+2027-01-02,Matchday 19,Brentford,Crystal Palace,0.6187,0.2157,0.1655,,,,
+2027-01-02,Matchday 19,Brighton,Man United,0.5856,0.2282,0.1862,,,,
+2027-01-02,Matchday 19,Liverpool,Coventry,0.7577,0.1577,0.0846,,,,
+2027-01-02,Matchday 19,Nott'm Forest,Fulham,0.434,0.287,0.279,,,,
+2027-01-02,Matchday 19,Sunderland,Hull,0.3584,0.3073,0.3343,,,,
+2027-01-03,Matchday 19,Chelsea,Newcastle,0.4507,0.2528,0.2965,,,,
+2027-01-03,Matchday 19,Man City,Tottenham,0.6815,0.2031,0.1154,,,,
